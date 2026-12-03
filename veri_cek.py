@@ -29,16 +29,34 @@ YAYIN_TURLERI = {
 }
 
 
-def get_json(url, referer):
+def get_json(url, referer, timeout=30, deneme_sayisi=3):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Referer": referer, "Accept": "application/json"})
-    for deneme in range(3):
+    for deneme in range(deneme_sayisi):
         try:
-            with urllib.request.urlopen(req, timeout=60) as r:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
                 return json.loads(r.read().decode("utf-8"))
         except Exception:
-            if deneme == 2:
+            if deneme == deneme_sayisi - 1:
                 raise
             time.sleep(2)
+
+
+def erisim_testi():
+    """İki siteye birer kısa istek atar; erişilemeyen varsa hemen anlaşılır bir mesajla çıkar."""
+    testler = [("AKBİS", f"{AKBIS_API}/filter-context", "https://akbis.balikesir.edu.tr/"),
+               ("YÖK Akademik", f"{YOK_API}/yayin/ana/tur/list", "https://akademik.yok.gov.tr/")]
+    sorun = False
+    for ad, url, ref in testler:
+        bas = time.time()
+        try:
+            get_json(url, ref, timeout=20, deneme_sayisi=1)
+            print(f"Erişim testi: {ad:<13} ERİŞİLEBİLİR ({time.time() - bas:.1f} sn)")
+        except Exception as e:
+            sorun = True
+            print(f"Erişim testi: {ad:<13} ERİŞİLEMİYOR ({time.time() - bas:.1f} sn) -> {type(e).__name__}: {e}")
+    if sorun:
+        print("Bu bilgisayardan kaynak sitelere erişilemiyor (GitHub sunucularında genelde yurt dışı engeli). Rapor güncellenmedi.")
+        sys.exit(1)
 
 
 def yok_rows(path, guid=""):
@@ -98,9 +116,12 @@ def simdi():
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     out_dir = sys.argv[1] if len(sys.argv) > 1 else "."
+    erisim_testi()
     kisiler, hatalar = [], []
     liste = bolum_listesi()
+    print(f"Bölümde {len(liste)} kişi bulundu.")
     for x in liste:
+        print(f"-> {x['full_name']} ...", flush=True)
         try:
             k = kisi_ham(x["slug"])
             kisiler.append(k)
