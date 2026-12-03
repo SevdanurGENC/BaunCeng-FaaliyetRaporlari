@@ -14,14 +14,17 @@ Sınıflandırma kuralları (kaynak verinin sınırları nedeniyle):
 - Kitap / bildiri: YÖK "kapsam" alanı (ulusal / uluslararası).
 - C-14 / C-16: YÖK "üniversite dışı deneyim" kayıtlarından tahmin; doğrulanmalı.
 """
+import base64
 import difflib
 import html
 import json
+import os
 import re
 import sys
 
 from docx import Document
 from docx.enum.section import WD_ORIENT
+from docx.enum.text import WD_ALIGN_PARAGRAPH, WD_BREAK
 from docx.shared import Pt, Cm, RGBColor
 
 BAUN = "BALIKESİR ÜNİVERSİTESİ"
@@ -407,15 +410,48 @@ def yil_raporu(ham, Y):
 
 
 # ---------------------------------------------------------------- Word çıktısı
+def logo_yolu():
+    """Üniversite logosu (baun_logo.png): betiğin yanında ya da çalışma klasöründe aranır; yoksa logosuz devam edilir."""
+    adaylar = ["baun_logo.png"]
+    if os.path.isfile(globals().get("__file__", "")):
+        adaylar.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "baun_logo.png"))
+    return next((a for a in adaylar if os.path.isfile(a)), None)
+
+
+def kapak_yaz(doc, bolum, Y):
+    """Kapak sayfası: logo + 2024 raporundaki başlık düzeni."""
+    logo = logo_yolu()
+    p = doc.add_paragraph()
+    p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    p.paragraph_format.space_before = Pt(36)
+    p.paragraph_format.space_after = Pt(60)
+    if logo:
+        p.add_run().add_picture(logo, width=Cm(9))
+    ust = ["BALIKESİR ÜNİVERSİTESİ", "MÜHENDİSLİK FAKÜLTESİ"]
+    alt = [tr_upper(re.sub(r"\s*Bölümü$", "", bolum)), f"{Y} YILI FAALİYET RAPORU"]
+    for grup, boy, bosluk in ((ust, 20, 0), (alt, 16, 48)):
+        for i, satir in enumerate(grup):
+            q = doc.add_paragraph()
+            q.alignment = WD_ALIGN_PARAGRAPH.CENTER
+            q.paragraph_format.space_before = Pt(bosluk if i == 0 else 0)
+            q.paragraph_format.space_after = Pt(10)
+            r = q.add_run(satir)
+            r.bold = True
+            r.font.size = Pt(boy)
+    doc.add_paragraph().add_run().add_break(WD_BREAK.PAGE)
+
+
 def docx_yaz(ham, Y, bolumler, kisiler, yol):
     doc = Document()
     sec = doc.sections[0]
     sec.orientation = WD_ORIENT.PORTRAIT
+    sec.page_width, sec.page_height = Cm(21), Cm(29.7)  # A4
     sec.left_margin = sec.right_margin = Cm(2)
     st = doc.styles["Normal"]
     st.font.name = "Times New Roman"
     st.font.size = Pt(11)
 
+    kapak_yaz(doc, ham["bolum"], Y)
     doc.add_heading(f"{Y} Yılı Birim Faaliyet Raporu – {ham['bolum']}", level=1)
     p = doc.add_paragraph()
     r = p.add_run(f"Taslak: YÖK Akademik ve BAUN AKBİS verilerinden otomatik üretildi (veri tarihi {ham['tarih']}). "
@@ -495,6 +531,8 @@ HTML = r"""<!DOCTYPE html>
   aside { width:290px; flex-shrink:0; background:var(--panel); border-right:1px solid var(--line); display:flex; flex-direction:column; position:sticky; top:0; height:100vh; }
   aside header { padding:16px; border-bottom:1px solid var(--line); }
   aside h1 { font-size:15px; margin:0 0 2px; }
+  .kimlik { display:flex; gap:10px; align-items:center; }
+  .kimlik img { width:44px; height:44px; flex-shrink:0; }
   aside .sub { color:var(--muted); font-size:12px; }
   .ctl { display:flex; gap:6px; margin-top:10px; }
   .ctl select, .ctl input { padding:6px 8px; border:1px solid var(--line); border-radius:6px; font:inherit; background:var(--input); color:var(--text); }
@@ -550,7 +588,7 @@ HTML = r"""<!DOCTYPE html>
   <aside>
     <header>
       <div class="ust">
-        <div><h1 id="baslik"></h1><div class="sub" id="altbaslik"></div></div>
+        <div class="kimlik"><img id="logo" src="__LOGO__" alt="Balıkesir Üniversitesi logosu"><div><h1 id="baslik"></h1><div class="sub" id="altbaslik"></div></div></div>
         <button type="button" class="tema" id="tema" aria-label="Temayı değiştir" title="Açık / koyu tema"></button>
       </div>
       <div class="ctl">
@@ -684,7 +722,7 @@ HTML = r"""<!DOCTYPE html>
     const d = new Date(), saat = (d.getHours() << 11) | (d.getMinutes() << 5) | (d.getSeconds() >> 1),
       tarih = ((d.getFullYear() - 1980) << 9) | ((d.getMonth() + 1) << 5) | d.getDate();
     for (const f of dosyalar) {
-      const ad = enc.encode(f.ad), veri = enc.encode(f.veri), crc = crc32(veri);
+      const ad = enc.encode(f.ad), veri = typeof f.veri === 'string' ? enc.encode(f.veri) : f.veri, crc = crc32(veri);
       const lh = new DataView(new ArrayBuffer(30));
       lh.setUint32(0, 0x04034b50, true); lh.setUint16(4, 20, true); lh.setUint16(6, 0x0800, true); lh.setUint16(8, 0, true);
       lh.setUint16(10, saat, true); lh.setUint16(12, tarih, true); lh.setUint32(14, crc, true);
@@ -715,7 +753,28 @@ HTML = r"""<!DOCTYPE html>
     return String(metin == null ? '' : metin).split('\n').map((s, i) => '<w:r>' + rpr + (i ? '<w:br/>' : '') + '<w:t xml:space="preserve">' + xe(s) + '</w:t></w:r>').join('');
   }
   const par = (runs, o) => '<w:p><w:pPr>' + ((o && o.keep) ? '<w:keepNext/>' : '') +
-    '<w:spacing w:before="' + ((o && o.once) || 0) + '" w:after="' + ((o && o.sonra) != null ? o.sonra : 60) + '"/></w:pPr>' + runs + '</w:p>';
+    '<w:spacing w:before="' + ((o && o.once) || 0) + '" w:after="' + ((o && o.sonra) != null ? o.sonra : 60) + '"/>' +
+    ((o && o.jc) ? '<w:jc w:val="' + o.jc + '"/>' : '') + '</w:pPr>' + runs + '</w:p>';
+  // Kapak: logo + 2024 raporundaki başlık düzeni
+  const LOGO = (() => { const s = $('#logo').getAttribute('src') || ''; if (!s.startsWith('data:image/png;base64,')) return null;
+    const b = atob(s.split(',')[1]), u = new Uint8Array(b.length); for (let i = 0; i < b.length; i++) u[i] = b.charCodeAt(i); return u; })();
+  function kapak(altSatir) {
+    const E = 9 * 360000;  // 9 cm (EMU)
+    const resim = LOGO ? '<w:r><w:drawing><wp:inline distT="0" distB="0" distL="0" distR="0"><wp:extent cx="' + E + '" cy="' + E + '"/><wp:docPr id="1" name="Logo"/>' +
+      '<a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"><a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture">' +
+      '<pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:nvPicPr><pic:cNvPr id="1" name="logo.png"/><pic:cNvPicPr/></pic:nvPicPr>' +
+      '<pic:blipFill><a:blip r:embed="rIdLogo"/><a:stretch><a:fillRect/></a:stretch></pic:blipFill>' +
+      '<pic:spPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="' + E + '" cy="' + E + '"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom></pic:spPr></pic:pic>' +
+      '</a:graphicData></a:graphic></wp:inline></w:drawing></w:r>' : '';
+    const bolumAdi = V.bolum.replace(/\s*Bölümü$/, '').toLocaleUpperCase('tr-TR');
+    let x = par(resim, { jc: 'center', once: 720, sonra: 1200 });
+    x += par(run('BALIKESİR ÜNİVERSİTESİ', { b: true, sz: 40 }), { jc: 'center', sonra: 200 });
+    x += par(run('MÜHENDİSLİK FAKÜLTESİ', { b: true, sz: 40 }), { jc: 'center', sonra: 200 });
+    x += par(run(bolumAdi, { b: true, sz: 32 }), { jc: 'center', once: 960, sonra: 200 });
+    x += par(run(yil + ' YILI FAALİYET RAPORU', { b: true, sz: 32 }), { jc: 'center', sonra: 200 });
+    if (altSatir) x += par(run(altSatir, { b: true, sz: 28 }), { jc: 'center', once: 600 });
+    return x + '<w:p><w:r><w:br w:type="page"/></w:r></w:p>';
+  }
   function tablo(cols, satirlar) {
     const n = cols.length, gen = Math.floor(9638 / n);
     const kenar = ['top', 'left', 'bottom', 'right', 'insideH', 'insideV'].map((k) => '<w:' + k + ' w:val="single" w:sz="4" w:space="0" w:color="000000"/>').join('');
@@ -732,7 +791,8 @@ HTML = r"""<!DOCTYPE html>
   function wordOlustur(slug) {
     const bolumMu = slug === '__bolum__', k = kisiMap[slug];
     const baslik = yil + ' Yılı Birim Faaliyet Raporu – ' + V.bolum + (bolumMu ? '' : ' – ' + (k.unvan ? k.unvan + ' ' : '') + k.ad);
-    let g = par(run(baslik, { b: true, sz: 28 }), { sonra: 120 });
+    let g = kapak(bolumMu ? '' : (k.unvan ? k.unvan + ' ' : '') + k.ad);
+    g += par(run(baslik, { b: true, sz: 28 }), { sonra: 120 });
     g += par(run('Taslak: YÖK Akademik ve BAUN AKBİS verilerinden otomatik üretildi (veri tarihi ' + V.tarih + '). ' +
       'Sarı vurgulu notlar doğrulanması gereken kayıtları gösterir. Proje No alanları kaynaklarda bulunmadığından boştur.', { i: true, sz: 18 }));
     g += par(run('A- Performans Bilgileri', { b: true }), { once: 120 });
@@ -754,17 +814,18 @@ HTML = r"""<!DOCTYPE html>
     });
     g += par('');
     const W = 'http://schemas.openxmlformats.org/wordprocessingml/2006/main';
-    const doc = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="' + W + '"><w:body>' + g +
+    const doc = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="' + W + '" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing"><w:body>' + g +
       '<w:sectPr><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="1134" w:right="1134" w:bottom="1134" w:left="1134" w:header="708" w:footer="708" w:gutter="0"/></w:sectPr></w:body></w:document>';
     const blob = zip([
       { ad: '[Content_Types].xml', veri: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types">' +
-        '<Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/>' +
+        '<Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Default Extension="png" ContentType="image/png"/>' +
         '<Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>' },
       { ad: '_rels/.rels', veri: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">' +
         '<Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>' },
-      { ad: 'word/_rels/document.xml.rels', veri: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"></Relationships>' },
+      { ad: 'word/_rels/document.xml.rels', veri: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">' +
+        (LOGO ? '<Relationship Id="rIdLogo" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/logo.png"/>' : '') + '</Relationships>' },
       { ad: 'word/document.xml', veri: doc },
-    ]);
+    ].concat(LOGO ? [{ ad: 'word/media/logo.png', veri: LOGO }] : []));
     const dosyaAdi = (bolumMu ? 'Birim_Faaliyet_Raporu_' + yil : (k.ad + '_' + yil + '_Faaliyet')).replace(/[^\p{L}\p{N}_-]+/gu, '_') + '.docx';
     return { blob, dosyaAdi };
   }
@@ -808,8 +869,10 @@ HTML = r"""<!DOCTYPE html>
 
 def html_yaz(veri, yol):
     js = json.dumps(veri, ensure_ascii=False).replace("</", "<\\/")
+    logo = logo_yolu()
+    logo_uri = "data:image/png;base64," + base64.b64encode(open(logo, "rb").read()).decode() if logo else ""
     with open(yol, "w", encoding="utf-8") as f:
-        f.write(HTML.replace("__DATA__", js).replace("__BASLIK__", html.escape(f"{veri['bolum']} – Faaliyet Raporu")))
+        f.write(HTML.replace("__LOGO__", logo_uri).replace("__DATA__", js).replace("__BASLIK__", html.escape(f"{veri['bolum']} – Faaliyet Raporu")))
 
 
 if __name__ == "__main__":

@@ -17,7 +17,7 @@ tablolar halinde gösteren tek dosyalık bir web sayfası (`index.html`) ve Word
 | 2 | `rapor_uret.py` | Ham veriden yıl bazında C-1 … C-16 bölümlerini oluşturur; `index.html`, Word raporları ve `rapor_veri.json` yazar |
 | 3 | `degisiklik.py` | Önceki günün `rapor_veri.json`'u ile karşılaştırıp eklenen/kaldırılan kayıtları listeler |
 
-Bölüm `veri_cek.py` içindeki `BOLUM_POZISYON` ile seçilir.
+Bölüm `veri_cek.py` içindeki `BOLUM_POZISYON` ile seçilir. Kapakta ve sayfada kullanılan üniversite logosu `baun_logo.png` dosyasıdır (betiklerin yanında durmalı; yoksa logosuz üretilir).
 
 ## GitHub Pages'te günlük otomatik güncelleme (token gerekmez)
 
