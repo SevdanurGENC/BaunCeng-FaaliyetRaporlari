@@ -1,0 +1,83 @@
+# Her gün YÖK Akademik + AKBİS verilerini çeker, raporu üretir ve GitHub Pages'te yayınlar.
+# Kişisel erişim anahtarı (PAT) ya da gizli değer (secret) gerekmez:
+#  - Kaynak siteler herkese açık, giriş istemiyor.
+#  - Depoya yazma ve Pages'e yayınlama için GitHub'ın her çalıştırmada kendiliğinden verdiği
+#    geçici izinler kullanılır (aşağıdaki "permissions" bölümü).
+name: Verileri güncelle ve yayınla
+
+on:
+  schedule:
+    - cron: "0 3 * * *"   # her gün 03:00 UTC = 06:00 Türkiye
+  workflow_dispatch:       # Actions sekmesinden elle çalıştırma
+  push:
+    branches: [main]
+    paths: ["*.py", "requirements.txt", ".github/workflows/**"]
+
+permissions:
+  contents: write   # veri/rapor_veri.json değişikliğini depoya kaydetmek için
+  pages: write      # GitHub Pages'e yayınlamak için
+  id-token: write   # Pages yayını için GitHub'ın kendi doğrulaması
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  guncelle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment:
+      name: github-pages
+      url: ${{ steps.yayin.outputs.page_url }}
+    env:
+      TZ: Europe/Istanbul
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Verileri çek (YÖK Akademik + AKBİS)
+        run: |
+          mkdir -p cikti
+          python veri_cek.py cikti
+
+      - name: Raporu üret (geçen yıl ve bu yıl)
+        run: |
+          Y=$(date +%Y)
+          python rapor_uret.py cikti/ham_veri.json cikti $((Y-1)) $Y
+
+      - name: Değişiklik özeti
+        run: python degisiklik.py veri/rapor_veri.json cikti/rapor_veri.json >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Veriyi depoya kaydet (değiştiyse)
+        run: |
+          mkdir -p veri
+          cp cikti/rapor_veri.json veri/rapor_veri.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add veri/rapor_veri.json
+          if git diff --cached --quiet; then
+            echo "Veri değişmedi."
+          else
+            git commit -m "Veri güncellemesi $(date '+%d.%m.%Y %H:%M')"
+            git push
+          fi
+
+      - name: Site dosyalarını hazırla
+        run: |
+          mkdir -p site
+          cp cikti/index.html site/index.html
+          cp cikti/Birim_Faaliyet_Raporu_*.docx site/
+          touch site/.nojekyll
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - id: yayin
+        uses: actions/deploy-pages@v4
