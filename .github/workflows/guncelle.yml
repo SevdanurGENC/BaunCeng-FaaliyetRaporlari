@@ -31,6 +31,7 @@ jobs:
       url: ${{ steps.yayin.outputs.page_url }}
     env:
       TZ: Europe/Istanbul
+      PYTHONUNBUFFERED: "1"
     steps:
       - uses: actions/checkout@v4
 
