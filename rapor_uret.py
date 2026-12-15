@@ -114,6 +114,21 @@ def tanimlar(Y):
 KISI_GORUNUMU = {"Ek-3", "Ek-4"}  # bölüm raporunda listelenmez
 
 
+# AKBİS'in isim benzerliği yüzünden yanlış kişiye bağladığı makaleler: (kişi, DOI).
+# AKBİS'te düzeltildiğinde satır silinebilir.
+HARIC_MAKALELER = {
+    ("ceylan-mustafa-furkan", "10.1177/20414196261504025"),   # yazar: M. Ceylan, Doğuş Üniversitesi
+    ("ceylan-mustafa-furkan", "10.1038/s41467-026-78440-w"),  # yazar: Mustafa Ceylan, Atatürk Üniversitesi Tıp Fak.
+}
+
+
+def tam_doi(metin):
+    """Metindeki makaleye özgü DOI. Yalnızca dergiyi gösteren eksik DOI'ler (ör. 10.30855/gmbd) sayılmaz."""
+    m = re.search(r"https://doi\.org/(10\.\d+/\S+)", metin)
+    d = m.group(1).lower().rstrip(".") if m else ""
+    return d if re.search(r"\d", d.partition("/")[2]) else ""
+
+
 # ---------------------------------------------------------------- sınıflandırma
 class Toplayici:
     """Bölüm genelinde satırları toplar; aynı kayıt birden çok kişide varsa birleştirir."""
@@ -130,8 +145,10 @@ class Toplayici:
         """ek_ekip=(sütun, metin): ekip bilgisi kaynakta yoksa, birleşen her kişi o sütuna eklenir."""
         rows = self.bolumler[kod]["rows"]
         bulanik = kod not in self.KESIN
+        # Aynı makale Türkçe ve İngilizce başlıkla iki kez girilmiş olabilir: DOI aynıysa tek kayıttır
+        doi = tam_doi(cells[0]) if kod in ("C-6", "C-7", "C-8") else ""
         for r in rows:
-            if r["_k"] == anahtar or (bulanik and benzer_mi(r["_k"], anahtar)):
+            if r["_k"] == anahtar or (bulanik and benzer_mi(r["_k"], anahtar)) or (doi and doi == tam_doi(r["cells"][0])):
                 if slug not in r["kisiler"]:
                     r["kisiler"].append(slug)
                     if ek_ekip and ek_ekip[1] not in r["cells"][ek_ekip[0]]:
@@ -148,7 +165,8 @@ def kisi_isle(T, kisi, unvanlar):
     guid = kisi["guid"]
 
     # AKBİS başlıkları (kaynak işareti ve AKBİS'e özgü kayıtlar için)
-    ak_art = [x for x in ak.get("articles", []) if yil_of(x.get("year")) == Y]
+    ak_art = [x for x in ak.get("articles", []) if yil_of(x.get("year")) == Y
+              and (slug, t(x.get("doi")).lower()) not in HARIC_MAKALELER]
     ak_pap = [x for x in ak.get("papers", []) if yil_of(x.get("publication_date")) == Y]
     ak_book = [x for x in ak.get("books", []) if yil_of(x.get("year")) == Y]
     ak_prj = ak.get("projects", [])
@@ -396,6 +414,15 @@ def kisi_isle(T, kisi, unvanlar):
         T.ekle("Ek-4", f"{slug}{x.get('dersId')}", [t(x["dersAdi"]), x["yil"], t(x.get("ogrenimAdi")), t(x.get("dilAdi")), t(x.get("dersSaati"))], slug, "YÖK")
 
 
+AKBIS_KAYITLARI = ("articles", "papers", "books", "projects", "student_theses")
+
+
+def yalniz_yoksis(ham):
+    """AKBİS kayıtları çıkarılmış kopya: isim ve unvan AKBİS'ten, faaliyetlerin tamamı YÖKSİS'ten gelir."""
+    return {**ham, "kisiler": [{**k, "akbis": {a: ([] if a in AKBIS_KAYITLARI else b) for a, b in k["akbis"].items()}}
+                               for k in ham["kisiler"]]}
+
+
 def yil_raporu(ham, Y):
     T = Toplayici(Y)
     unvanlar = {k["guid"]: UNVAN.get(t(k["akbis"].get("title")), t(k["akbis"].get("title"))) for k in ham["kisiler"] if k["guid"]}
@@ -441,7 +468,7 @@ def kapak_yaz(doc, bolum, Y):
     doc.add_paragraph().add_run().add_break(WD_BREAK.PAGE)
 
 
-def docx_yaz(ham, Y, bolumler, kisiler, yol):
+def docx_yaz(ham, Y, bolumler, kaynak, yol):
     doc = Document()
     sec = doc.sections[0]
     sec.orientation = WD_ORIENT.PORTRAIT
@@ -454,7 +481,7 @@ def docx_yaz(ham, Y, bolumler, kisiler, yol):
     kapak_yaz(doc, ham["bolum"], Y)
     doc.add_heading(f"{Y} Yılı Birim Faaliyet Raporu – {ham['bolum']}", level=1)
     p = doc.add_paragraph()
-    r = p.add_run(f"Taslak: YÖK Akademik ve BAUN AKBİS verilerinden otomatik üretildi (veri tarihi {ham['tarih']}). "
+    r = p.add_run(f"Taslak: {kaynak} verilerinden otomatik üretildi (veri tarihi {ham['tarih']}). "
                   "Sarı vurgulu notlar doğrulanması gereken kayıtları gösterir. Proje No alanları kaynaklarda bulunmadığından boştur.")
     r.italic = True
     r.font.size = Pt(9)
@@ -524,6 +551,7 @@ HTML = r"""<!DOCTYPE html>
   .ust { display:flex; justify-content:space-between; align-items:flex-start; gap:8px; }
   .tema { background:none; border:1px solid var(--line); color:var(--text); border-radius:6px; width:30px; height:30px; cursor:pointer; font-size:15px; line-height:1; flex-shrink:0; }
   .tema:hover { background:var(--bg); }
+  .kaynak { display:flex; gap:7px; align-items:center; margin-top:10px; font-size:13px; cursor:pointer; }
   .guncel { color:var(--muted); font-size:11px; margin-top:6px; }
   * { box-sizing:border-box; }
   body { margin:0; font:14px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--text); background:var(--bg); }
@@ -595,6 +623,7 @@ HTML = r"""<!DOCTYPE html>
         <select id="yil" aria-label="Yıl"></select>
         <input id="ara" type="search" placeholder="Akademisyen ara…" aria-label="Akademisyen ara">
       </div>
+      <label class="kaynak"><input type="checkbox" id="akbis"> AKBİS kayıtlarını da göster</label>
       <button type="button" class="btn" id="topluWord" title="Tüm bölüm, şablondaki C-1 … C-16 başlıklarıyla">Toplu Word raporu (.docx)</button>
       <div class="guncel" id="guncel"></div>
     </header>
@@ -623,7 +652,9 @@ HTML = r"""<!DOCTYPE html>
   $('#baslik').textContent = V.bolum;
   yillar.forEach((y) => $('#yil').append(el('option', { value: y, text: y })));
 
-  const bolumler = () => V.yillar[yil];
+  let akbis = false;  // false: yalnızca YÖKSİS
+  const bolumler = () => (akbis ? V.yillar_akbis : V.yillar)[yil];
+  const kaynakAdi = () => akbis ? 'YÖK Akademik ve BAUN AKBİS' : 'YÖKSİS (YÖK Akademik)';
   const kisiSatirlari = (b, slug) => slug === '__bolum__' ? (KISI_GORUNUMU.includes(b.kod) ? [] : b.rows) : b.rows.filter((r) => r.kisiler.includes(slug));
   const toplam = (slug) => bolumler().filter((b) => !b.kod.startsWith('Ek') || slug !== '__bolum__')
     .reduce((a, b) => a + (b.kod.startsWith('C') ? kisiSatirlari(b, slug).length : 0), 0);
@@ -657,7 +688,7 @@ HTML = r"""<!DOCTYPE html>
   function goster() {
     liste();
     const m = $('#icerik'); m.textContent = '';
-    if (history.replaceState) history.replaceState(null, '', '#' + yil + '/' + secili);
+    if (history.replaceState) history.replaceState(null, '', '#' + yil + '/' + secili + (akbis ? '/akbis' : ''));
     const bolumMu = secili === '__bolum__';
     const k = kisiMap[secili];
     const aktar = el('div', { class: 'aktar' });
@@ -669,7 +700,7 @@ HTML = r"""<!DOCTYPE html>
     if (bolumMu) {
       aktar.append(wbtn('Word’e aktar (toplu)', '__bolum__'));
       m.append(el('div', { class: 'bas' },
-        el('div', {}, el('h2', { text: yil + ' Yılı Birim Faaliyet Raporu' }), el('div', { class: 'birim', text: V.bolum + ' · YÖK Akademik + AKBİS · veri tarihi ' + V.tarih })),
+        el('div', {}, el('h2', { text: yil + ' Yılı Birim Faaliyet Raporu' }), el('div', { class: 'birim', text: V.bolum + ' · ' + kaynakAdi() + ' · veri tarihi ' + V.tarih })),
         aktar));
     } else {
       const links = el('div', { class: 'links' });
@@ -704,11 +735,13 @@ HTML = r"""<!DOCTYPE html>
       const a = e.target.closest('a'); if (!a) return;
       e.preventDefault(); const s = document.getElementById(a.getAttribute('href').slice(1)); if (s) s.scrollIntoView({ behavior: 'smooth' });
     });
-    m.append(el('footer', { text: 'Kaynaklar: YÖK Akademik ve BAUN AKBİS. "YÖK + AKBİS": kayıt iki sistemde de var; "AKBİS": yalnızca AKBİS\'te var. ' +
+    m.append(el('footer', { text: (akbis ? 'Kaynaklar: YÖK Akademik ve BAUN AKBİS. "YÖK + AKBİS": kayıt iki sistemde de var; "AKBİS": yalnızca AKBİS\'te var. '
+      : 'Kaynak: YÖKSİS (YÖK Akademik). Yalnızca AKBİS\'te bulunan kayıtlar listelenmez. ') +
       'Proje durumu tarihlerden çıkarılmıştır. Sarı notlu kayıtlar doğrulanmalıdır.' }));
     window.scrollTo(0, 0);
   }
 
+  $('#akbis').addEventListener('change', (e) => { akbis = e.target.checked; goster(); });
   $('#yil').addEventListener('change', (e) => { yil = e.target.value; goster(); });
   // ------------------------------------------------------------ Word (.docx) üretimi
   // Kütüphane kullanmadan: WordprocessingML belgesi + sıkıştırmasız ZIP.
@@ -793,7 +826,7 @@ HTML = r"""<!DOCTYPE html>
     const baslik = yil + ' Yılı Birim Faaliyet Raporu – ' + V.bolum + (bolumMu ? '' : ' – ' + (k.unvan ? k.unvan + ' ' : '') + k.ad);
     let g = kapak(bolumMu ? '' : (k.unvan ? k.unvan + ' ' : '') + k.ad);
     g += par(run(baslik, { b: true, sz: 28 }), { sonra: 120 });
-    g += par(run('Taslak: YÖK Akademik ve BAUN AKBİS verilerinden otomatik üretildi (veri tarihi ' + V.tarih + '). ' +
+    g += par(run('Taslak: ' + kaynakAdi() + ' verilerinden otomatik üretildi (veri tarihi ' + V.tarih + '). ' +
       'Sarı vurgulu notlar doğrulanması gereken kayıtları gösterir. Proje No alanları kaynaklarda bulunmadığından boştur.', { i: true, sz: 18 }));
     g += par(run('A- Performans Bilgileri', { b: true }), { once: 120 });
     bolumler().filter((b) => b.kod.startsWith('C-')).forEach((b) => {
@@ -826,7 +859,7 @@ HTML = r"""<!DOCTYPE html>
         (LOGO ? '<Relationship Id="rIdLogo" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/logo.png"/>' : '') + '</Relationships>' },
       { ad: 'word/document.xml', veri: doc },
     ].concat(LOGO ? [{ ad: 'word/media/logo.png', veri: LOGO }] : []));
-    const dosyaAdi = (bolumMu ? 'Birim_Faaliyet_Raporu_' + yil : (k.ad + '_' + yil + '_Faaliyet')).replace(/[^\p{L}\p{N}_-]+/gu, '_') + '.docx';
+    const dosyaAdi = (bolumMu ? 'Birim_Faaliyet_Raporu_' + yil : (k.ad + '_' + yil + '_Faaliyet')).concat(akbis ? '_AKBIS_dahil' : '').replace(/[^\p{L}\p{N}_-]+/gu, '_') + '.docx';
     return { blob, dosyaAdi };
   }
 
@@ -858,6 +891,7 @@ HTML = r"""<!DOCTYPE html>
   $('#ara').addEventListener('input', liste);
   const h = decodeURIComponent(location.hash.slice(1)).split('/');
   if (V.yillar[h[0]]) { yil = h[0]; $('#yil').value = yil; }
+  if (h[2] === 'akbis') { akbis = true; $('#akbis').checked = true; }
   if (h[1] && (h[1] === '__bolum__' || kisiMap[h[1]])) secili = h[1];
   goster();
 })();
@@ -879,12 +913,20 @@ if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     ham_yol, out_dir, yillar = sys.argv[1], sys.argv[2], [int(y) for y in sys.argv[3:]]
     ham = json.load(open(ham_yol, encoding="utf-8"))
-    veri = {"bolum": ham["bolum"], "tarih": ham["tarih"], "yillar": {}, "kisiler": []}
+    veri = {"bolum": ham["bolum"], "tarih": ham["tarih"], "yillar": {}, "yillar_akbis": {}, "kisiler": []}
+    yoksis = yalniz_yoksis(ham)
     for Y in yillar:
-        bolumler = yil_raporu(ham, Y)
-        veri["yillar"][str(Y)] = bolumler
-        docx_yaz(ham, Y, bolumler, ham["kisiler"], f"{out_dir}/Birim_Faaliyet_Raporu_{Y}.docx")
-        print(Y, " ".join(f"{b['kod']}:{len(b['rows'])}" for b in bolumler))
+        # Varsayılan görünüm yalnızca YÖKSİS; AKBİS dahil olan sayfadaki düğmeyle açılır
+        for alan, kaynak_veri, kaynak, ek in (("yillar", yoksis, "YÖKSİS (YÖK Akademik)", ""),
+                                              ("yillar_akbis", ham, "YÖK Akademik ve BAUN AKBİS", "_AKBIS_dahil")):
+            bolumler = yil_raporu(kaynak_veri, Y)
+            if alan == "yillar":
+                for b in bolumler:
+                    for r in b["rows"]:
+                        r["kaynak"] = r["kaynak"].replace("YÖK", "YÖKSİS")
+            veri[alan][str(Y)] = bolumler
+            docx_yaz(ham, Y, bolumler, kaynak, f"{out_dir}/Birim_Faaliyet_Raporu_{Y}{ek}.docx")
+            print(Y, alan, " ".join(f"{b['kod']}:{len(b['rows'])}" for b in bolumler))
     for k in ham["kisiler"]:
         ak = k["akbis"]
         veri["kisiler"].append({

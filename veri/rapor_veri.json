@@ -1,6 +1,6 @@
 {
  "bolum": "Bilgisayar Mühendisliği Bölümü",
- "tarih": "04.12.2026 00:44",
+ "tarih": "16.12.2026 00:38",
  "yillar": {
   "2025": [
    {
@@ -18,16 +18,4422 @@
      {
       "cells": [
        "",
-       "Makine Öğrenmesi Yöntemleri ile Kripto Varlık Piyasalarında Fiyat Balonlarının Tahmini",
-       "Prof. Dr. Ayhan İSTANBULLU (görevi belirtilmemiş)",
-       "19.06.2024",
-       ""
+       "Derin Öğrenme Algoritmaları kullanılarak Elektrolüminesans Görüntüleri ile Fotovoltaik Hücrelerde Kusur Tespiti",
+       "Faruk ÖZEL (Araştırmacı), Prof. Dr. Ayhan İSTANBULLU (Danışman)",
+       "29.04.2024",
+       "45000"
       ],
       "kisiler": [
        "istanbullu-ayhan"
       ],
-      "kaynak": "AKBİS",
-      "not": "Bitiş tarihi girilmemiş. Yürütücü bilgisi kaynakta yok; yürütücünün kurumu doğrulanmalı."
+      "kaynak": "YÖKSİS",
+      "not": "Yürütücü bilgisi kaynakta yok; yürütücünün kurumu doğrulanmalı."
+     },
+     {
+      "cells": [
+       "",
+       "Makine Öğrenmesi Yöntemleri ile Kripto Varlık Piyasalarında Fiyat Balonlarının Tahmini",
+       "Fatma Feyza AKYOL (Araştırmacı), Prof. Dr. Ayhan İSTANBULLU (Danışman)",
+       "19.06.2024",
+       "30000"
+      ],
+      "kisiler": [
+       "istanbullu-ayhan"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": "Yürütücü bilgisi kaynakta yok; yürütücünün kurumu doğrulanmalı."
+     },
+     {
+      "cells": [
+       "",
+       "DERİN ÇEKME SÜRECİ İLE ŞEKİLLENDİRİLEN SACLARDA TEMASSIZ ÇATLAK TESPİTİ İÇİN YENİ BİR OPTİK ÖLÇÜM SİSTEMİ",
+       "Yavuz EGE (Yürütücü), Doç. Dr. Hüseyin GÜNEŞ (Araştırmacı), Hakan ÇITAK (Araştırmacı), Sabri BIÇAKÇI (Araştırmacı), Mustafa ÇORAMIK (Araştırmacı)",
+       "06.05.2024",
+       "99900"
+      ],
+      "kisiler": [
+       "gunes-huseyin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "",
+       "Balıkesir İlinde Diyabet Riskinin Makine Öğrenimi ve Kuantum Makine Öğrenimi Yöntemleri ile Tahmin Edilmesi",
+       "Dr. Öğr. Üyesi Sevdanur GENÇ (Yürütücü)",
+       "27.11.2025",
+       "121000"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": "Bitiş tarihi girilmemiş."
+     }
+    ]
+   },
+   {
+    "kod": "C-2",
+    "baslik": "Fakültemizde Balıkesir Üniversitesi BAP Koordinatörlüğü tarafından desteklenip 2025 yılında tamamlanan proje bilgileri aşağıdadır:",
+    "cols": [
+     "Proje No",
+     "Projenin Adı",
+     "Proje Ekibinin Soyadı, Adı, Görevi (Yürütücü, Araştırıcı, Danışman)",
+     "Başlangıç / Bitiş Tarihi",
+     "Bütçesi (TL)"
+    ],
+    "liste": false,
+    "rows": []
+   },
+   {
+    "kod": "C-3",
+    "baslik": "Fakültemizde BAP Koordinatörlüğü dışında diğer ulusal kurumlar tarafından desteklenip 2025 yılında devam eden ve proje yürütücüsünün Balıkesir Üniversitesi’nde olduğu proje bilgileri aşağıdadır:",
+    "cols": [
+     "Proje No",
+     "Projenin Adı",
+     "Proje Ekibinin Soyadı, Adı, Görevi (Yürütücü, Araştırıcı, Danışman)",
+     "Başlangıç Tarihi",
+     "Bütçesi (TL)"
+    ],
+    "liste": false,
+    "rows": [
+     {
+      "cells": [
+       "",
+       "Balıkesir Milli Mücadele Dönemi'nin Sanal Gerçeklik Teknolojisi ile Canlandırılması",
+       "Dr. Öğr. Üyesi Sevdanur GENÇ (Danışman)",
+       "15.04.2025",
+       "6000"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": "Destekleyen: TÜBİTAK PROJESİ (Tübitak 2209). Yürütücü bilgisi kaynakta yok; yürütücünün kurumu doğrulanmalı. TÜBİTAK 2209 öğrenci projesi."
+     },
+     {
+      "cells": [
+       "",
+       "Yapay Zeka Destekli Meme Kanseri Tespiti: Mamografi Görüntülerinde YOLO Modeli Uygulaması",
+       "Dr. Öğr. Üyesi Sevdanur GENÇ (Danışman)",
+       "15.04.2025",
+       "6000"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": "Destekleyen: TÜBİTAK PROJESİ (Tübitak 2209). Yürütücü bilgisi kaynakta yok; yürütücünün kurumu doğrulanmalı. TÜBİTAK 2209 öğrenci projesi."
+     },
+     {
+      "cells": [
+       "",
+       "Skolyoz Hastaları için Özgün Bir Veri Seti ve Yapay Zeka Uygulamaları: YOLO ve CNN Modellerinin Karşılaştırılması",
+       "Dr. Öğr. Üyesi Sevdanur GENÇ (Danışman)",
+       "15.04.2025",
+       "6000"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": "Destekleyen: TÜBİTAK PROJESİ (Tübitak 2209). Yürütücü bilgisi kaynakta yok; yürütücünün kurumu doğrulanmalı. TÜBİTAK 2209 öğrenci projesi."
+     }
+    ]
+   },
+   {
+    "kod": "C-4",
+    "baslik": "Fakültemizde BAP Koordinatörlüğü dışında diğer ulusal kurumlar tarafından desteklenip 2025 yılında tamamlanan ve proje yürütücüsünün Balıkesir Üniversitesi’nde olduğu proje bilgileri aşağıdadır:",
+    "cols": [
+     "Proje No",
+     "Projenin Adı",
+     "Proje Ekibinin Soyadı, Adı, Görevi (Yürütücü, Araştırıcı, Danışman)",
+     "Başlangıç Tarihi / Bitiş Tarihi",
+     "Bütçesi (TL)"
+    ],
+    "liste": false,
+    "rows": [
+     {
+      "cells": [
+       "",
+       "Yapay Zeka ile Ağ Trafiğinde Anomali Tespiti",
+       "Dr. Öğr. Üyesi Sevdanur GENÇ (Danışman)",
+       "15.04.2025 / 15.12.2025",
+       "6000"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": "Destekleyen: TÜBİTAK PROJESİ (Tübitak 2209). Yürütücü bilgisi kaynakta yok; yürütücünün kurumu doğrulanmalı. TÜBİTAK 2209 öğrenci projesi."
+     },
+     {
+      "cells": [
+       "",
+       "Bilim Söyleşileri Konuşmacı 2025 - 827308",
+       "Dr. Öğr. Üyesi Sevdanur GENÇ (Eğitmen)",
+       "30.04.2025 / 16.05.2025",
+       "3000"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": "Destekleyen: TÜBİTAK PROJESİ. Yürütücü bilgisi kaynakta yok; yürütücünün kurumu doğrulanmalı."
+     }
+    ]
+   },
+   {
+    "kod": "C-5",
+    "baslik": "Fakültemizde 2025 yılında devam eden ve proje yürütücüsünün Balıkesir Üniversitesi dışındaki kurumlarda olduğu proje bilgileri.",
+    "cols": [
+     "Destekleyen kuruluş",
+     "Program",
+     "Projenin Adı",
+     "Proje Ekibinin Soyadı- Adı, Görevi (Yürütücü, Araştırıcı, Danışman)",
+     "Başlangıç Tarihi / Bitiş Tarihi",
+     "Bütçesi (TL)"
+    ],
+    "liste": false,
+    "rows": [
+     {
+      "cells": [
+       "Yükseköğretim Kurumu (BAP)",
+       "",
+       "Nörogörüntüler Kullanarak Alzheimer ve Hafif Bilişsel Bozukluk Hastalıklarını Erken Tespit Eden bir Derin Öğrenme Çerçevesi: DeepBrain (A Deep Learning Framework for Early Detection of Alzheimer and Mild Cognitive Impairment Diseases Using Neuroimages: DeepBrain)",
+       "Rukiye KARAKIŞ (Yürütücü), Kali GÜRKAHRAMAN (Araştırmacı), Burhanettin ÇİĞDEM (Araştırmacı), Dr. Öğr. Üyesi Emre ÜNSAL (Araştırmacı)",
+       "22.02.2023 / 21.02.2026",
+       "261605"
+      ],
+      "kisiler": [
+       "unsal-emre"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Uluslararası İkili İşbirliği Programları",
+       "",
+       "Şebeke Planlama Ve Operasyonları Için Dijital Süreç İkiz Entegrasyonu Yoluyla Dağıtım Şebekelerinde Karar Verme Sürecinin Geliştirilmesi",
+       "Ahmet AKSÖZ (Yürütücü), Saadin OYUCU (Araştırmacı), Mustafa ŞEKER (Araştırmacı), Dr. Öğr. Üyesi Emre ÜNSAL (Araştırmacı)",
+       "01.04.2024 / 01.04.2026",
+       "1778896 EUR"
+      ],
+      "kisiler": [
+       "unsal-emre"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Diğer",
+       "Ulusal",
+       "Nesnelerin İnterneti Tabanlı Biyomedikal Cihaz Parametreleri Takip Sistemi",
+       "Dr. Öğr. Üyesi Emre ÜNSAL (Yürütücü), Ahmet Fırat YELKUVAN (Yürütücü)",
+       "01.12.2023 / 16.04.2025",
+       "661700"
+      ],
+      "kisiler": [
+       "unsal-emre"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     }
+    ]
+   },
+   {
+    "kod": "C-6",
+    "baslik": "Fakültemizde 2025 yılında SCI, SCI-Expanded, SSCI ve AHCI kapsamındaki indekslerde yayımlanan makale bilgileri aşağıdadır:",
+    "cols": null,
+    "liste": true,
+    "rows": [
+     {
+      "cells": [
+       "TAŞCI MUSTAFA, İSTANBULLU AYHAN, TÜMEN VEDAT, KOŞUNALP SELAHATTİN (2025). FPGA-QNN: Quantized Neural Network Hardware Acceleration on FPGAs. Applied Sciences, 15(2). https://doi.org/10.3390/app15020688 [SCI]"
+      ],
+      "kisiler": [
+       "istanbullu-ayhan"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "ÖZLÜK RESUL, AYDIN FATİH, YILDIZ YUSUF (2025). Artificial intelligence algorithms, simulation tools and software for optimization of adaptive facades: A systematic literature review. Journal of Building Engineering, 106. https://doi.org/10.1016/j.jobe.2025.112566 [SCI-Expanded]"
+      ],
+      "kisiler": [
+       "aydin-fatih"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "ersoy İzzet, ÜNSAL EMRE, GÜRSOY ÖNDER (2025). A Multi-Criteria Forest Fire Danger Assessment System on GIS Using Literature-Based Model and Analytical Hierarchy Process Model for Mediterranean Coast of Manavgat, Türkiye. SUSTAINABILITY, 17(5). https://doi.org/10.3390/su17051971 [SCI-Expanded]"
+      ],
+      "kisiler": [
+       "unsal-emre"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "ÖZTÜRK MEHMET AKİF, ÜNSAL EMRE, YELKUVAN AHMET FIRAT (2025). Development of an Internet of Things-Based Ultra-Pure Water Quality Monitoring System. SENSORS, 25(4). https://doi.org/10.3390/s25041186 [SCI-Expanded]"
+      ],
+      "kisiler": [
+       "unsal-emre"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "YÜKSEL MEHMET, DENİZ FIRAT, ÜNSAL EMRE (2025). ANN-Based Prediction of OSL Decay Curves in Quartz from Turkish Mediterranean Beach Sand. CRYSTALS, 15(8). https://doi.org/10.3390/cryst15080733 [SCI-Expanded]"
+      ],
+      "kisiler": [
+       "unsal-emre"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "ŞEKER MUSTAFA, ÜNSAL EMRE, AKSÖZ AHMET, DURSUN MAHİR (2025). A Novel Voltage-Current Characteristic Model for Understanding of Electric Arc Furnace Behavior Using Experimental Data and Grey Wolf Optimization Algorithm. APPLIED SCIENCES-BASEL, 15(7). https://doi.org/10.3390/app15074005 [SCI-Expanded]"
+      ],
+      "kisiler": [
+       "unsal-emre"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "YÜKSEL MEHMET, ÜNSAL EMRE (2025). Thermoluminescence Properties of Plagioclase Mineral and Modelling of TL Glow Curves with Artificial Neural Networks. APPLIED SCIENCES-BASEL, 15(8). https://doi.org/10.3390/app15084260 [SCI-Expanded]"
+      ],
+      "kisiler": [
+       "unsal-emre"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Çenet Rıza, ÜNSAL EMRE, CANBAZ OKTAY (2025). Classification of Hydrothermal Alteration Types from Thin-Section Images Using Deep Convolutional Neural Networks. APPLIED SCIENCES-BASEL, 15(22). https://doi.org/10.3390/app152212274 [SCI-Expanded]"
+      ],
+      "kisiler": [
+       "unsal-emre"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     }
+    ]
+   },
+   {
+    "kod": "C-7",
+    "baslik": "Fakültemizde 2025 yılında SCI, SCI-Expanded, SSCI ve AHCI kapsamı dışındaki diğer uluslararası indekslerde (Alan indeksi vb.) yayımlanan makale bilgileri aşağıdadır:",
+    "cols": null,
+    "liste": true,
+    "rows": [
+     {
+      "cells": [
+       "İSTANBULLU AYHAN, YÖRÜK YUNUS EMRE, Tulaganova Fotimo, Eshmuradov D.E. (2025). Morphological Analysis Of Blood Cell And Leykemia Diagnosis Based On The Yolo V11 Model And The Neyman-Pearson Hypothesis. American Journal of Applied Science and Technology, 5(12), 260-265. https://doi.org/10.37547/ajast/Volume05Issue12-47 [Diğer endeksler]"
+      ],
+      "kisiler": [
+       "istanbullu-ayhan"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "KAHRAMAN ABDULGANİ (2025). Machine Learning Techniques for Improved Prediction of Cardiovascular Diseases Using Integrated Healthcare Data. Frontiers in Artificial Intelligence. https://doi.org/10.3389/frai.2025.1694450 [ESCI]"
+      ],
+      "kisiler": [
+       "kahraman-abdulgani"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "KUVAT GÜLTEKİN, KUVAT ÖZLEM (2025). Metasezgisel Algoritma Seçiminde Kriter Önceliklerinin AHP Yöntemiyle Belirlenmesi. Türk Mühendislik Araştırma ve Eğitimi Dergisi, 4(2), 197-205. [Diğer endeksler]"
+      ],
+      "kisiler": [
+       "kuvat-gultekin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "AKKUŞ HİLMİ TUNAHAN, ÖZCAN MEHMET, GENÇ SEVDANUR (2025). Kuantum Finans Alanında Ortaya Çıkan Eğilimler: Web of Science Verilerini Kullanarak Bibliyometrik Bir Araştırma. Pamukkale Üniversitesi İşletme Araştırmaları Dergisi, 12(2), 753-765. https://doi.org/10.47097/piar.1817737 [Diğer endeksler]"
+      ],
+      "kisiler": [
+       "ozcan-mehmet",
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "AKKUŞ HİLMİ TUNAHAN, ÖZCAN MEHMET (2025). ULUSLARARASI TİCARETTE BLOKZİNCİR TEKNOLOJİSİNİN KULLANIMI: BİBLİOMETRİK ANALİZ. Uluslararası Akademik Çalışmalar Dergisi, 3, 15-26. https://doi.org/10.29228/jacademia.88442 [Diğer endeksler]"
+      ],
+      "kisiler": [
+       "ozcan-mehmet"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "GENÇ SEVDANUR (2025). Feature Selection Using Quantum Feature Maps: Performance Analysis of Classical and Quantum Models on the Breast Cancer Dataset. International Journal of Data Science and Applications, 7(1), 28-44. [Diğer endeksler]"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "GENÇ SEVDANUR (2025). Edge Detection in Image Processing with Quantum Hadamard Transform: Theory and Application. The International Journal of Innovative Approaches in Science Research (IJIASR). [Diğer endeksler]"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Sobirjonovna Yakubova Noilakhon, GENÇ SEVDANUR (2025). Application Of Dynamic Objects Control Using Quantum-Fuzzy Algorithms. Development Of Science, 352-362. [Endekste taranmıyor]"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     }
+    ]
+   },
+   {
+    "kod": "C-8",
+    "baslik": "Fakültemizde 2025 yılında Ulakbim TR dizin kapsamında yayımlanan makale bilgileri aşağıdadır:",
+    "cols": null,
+    "liste": true,
+    "rows": [
+     {
+      "cells": [
+       "AKYOL FATMA FEYZA, ÖZEL FARUK, İSTANBULLU AYHAN (2025). Disease Detection in Tomato Fruit Using Deep Learning Algorithms: Comparative Analysis. Sakarya University Journal of Computer and Information Sciences (Online), 8(2). https://doi.org/10.35377/saucis...161332 [TR DİZİN]"
+      ],
+      "kisiler": [
+       "istanbullu-ayhan"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "CEYLAN MUSTAFA FURKAN, KAVUT SELÇUK (2025). Sızma Denemeleri: Ölçünler, Süreçler ve Kandırma Teknikleri Üzerine Bir İnceleme. Bilgisayar Bilimleri ve Mühendisliği Dergisi, 18(1), 64-85. https://doi.org/10.54525/bbmd.1652127 [TR DİZİN]"
+      ],
+      "kisiler": [
+       "kavut-selcuk",
+       "ceylan-mustafa-furkan"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "ÜNSAL EMRE, KARAKUŞ AHMET TURAN (2025). A Comparative Benchmark Study of Large Language Models on Turkish NLP Tasks: A Comparison of ChatGPT and DeepSeek. International Journal of Innovative Engineering Applications, 9(2). https://doi.org/10.46460/ijiea.1737325 [TR DİZİN]"
+      ],
+      "kisiler": [
+       "unsal-emre"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "ÖZCAN MEHMET, EZİRMİK ABDURRAHİM HÜSEYİN (2025). Traffic sign classification for autonomous vehicles using convolutional neural networks. Akıllı Ulaşım Sistemleri ve Uygulamaları Dergisi (Online), 8. https://doi.org/10.51513/jitsa.1746494 [TR DİZİN]"
+      ],
+      "kisiler": [
+       "ozcan-mehmet",
+       "ezirmik-abdurrahim-huseyin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     }
+    ]
+   },
+   {
+    "kod": "C-9",
+    "baslik": "Fakültemiz öğretim elamanları tarafından 2025 yılında gerçekleştirilen ulusal kitap editörlüğü ve / veya bölüm yazarlığı bilgileri aşağıdadır:",
+    "cols": null,
+    "liste": true,
+    "rows": []
+   },
+   {
+    "kod": "C-10",
+    "baslik": "Biriminiz öğretim elamanları tarafından 2025 yılında gerçekleştirilen uluslararası kitap editörlüğü ve / veya bölüm yazarlığı bilgileri aşağıdadır:",
+    "cols": null,
+    "liste": true,
+    "rows": [
+     {
+      "cells": [
+       "Mühendislikte Güncel Kavramlar ve Yenilikçi Araştırmalar\nBölüm Adı: Güneş Paneli Kusurlarının Görüntü İşleme Modelleriyle Otomatik Tespiti: Elektrolüminesans Görüntüler Üzerinden Model Karşılaştırmalı Yaklaşım, ÖZEL FARUK, İSTANBULLU AYHAN, Yayın Yeri: All Sciences Academy, Editör: ÖZKAYA UMUT, Sayfa sayısı: 768, ISBN: 978-625-8536-32-4"
+      ],
+      "kisiler": [
+       "istanbullu-ayhan"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Yapay Zekâ Tabanlı Sistemler: Teori, Uygulama ve Gelecek Perspektifleri-2\nBölüm Adı: AKADEMİK YAZIM İÇİN REFERANS YÖNETİM YAZILIMLARININ KARŞILAŞTIRMALI ANALİZİ, Dağlı Furkan Enes, İSTANBULLU AYHAN, Kalay Yiğit, Çelikaslan Şirin Gültekin, Şölenci Yunus Emre, Çiçek Nevfel Emre, Biçkici Öykü, KURT Büşra Mert, Yayın Yeri: Bidge Yayınları, Editör: GÜLBANDILAR EYYÜP, Sayfa sayısı: 311, ISBN: 978-625-8567-79-3"
+      ],
+      "kisiler": [
+       "istanbullu-ayhan"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "ARTIFICIAL INTELLIGENCE FUTURE FRONTIERS OF GENERATIVE AI IN ENGINEERING\nBölüm Adı: SUSTAINABILITY AND ENVIRONMENTAL MODELING WITH GENERATIVE ARTIFICIAL INTELLIGENCE, ÜNSAL EMRE, YELKUVAN AHMET FIRAT, Yayın Yeri: Livre de Lyon, Editör: YÜKSEK AHMET GÜRKAN, ŞEKER ABDULKADİR, Sayfa sayısı: 360, ISBN: 978-2-38236-948-7"
+      ],
+      "kisiler": [
+       "unsal-emre"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "HEALTH & SCIENCE 2025-IV\nBölüm Adı: The Role Of Big Data In Pandemic Prediction And Management, GENÇ SEVDANUR, CEYLAN MUSTAFA FURKAN, Yayın Yeri: Efe Akademi, Editör: YÜCETAŞ ŞEYHO CEM, Sayfa sayısı: 543, ISBN: 978-625-392-797-4"
+      ],
+      "kisiler": [
+       "genc-sevdanur",
+       "ceylan-mustafa-furkan"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "HEALTH & SCIENCE 2025-IV\nBölüm Adı: Integrating Artifical Intelligence In Radiology Practice, GENÇ SEVDANUR, Yayın Yeri: Efe Akademi, Editör: YÜCETAŞ ŞEYHO CEM, Sayfa sayısı: 543, ISBN: 978-625-392-797-4"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "HEALTH & SCIENCE 2025-II\nBölüm Adı: Machine Learning Models In Differential Diagnosis Of Lung Diseases, GENÇ SEVDANUR, Yayın Yeri: Efe Akademi, Editör: DURAN HATİCE ESRA, Sayfa sayısı: 517, ISBN: 978-625-392-549-9"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "HEALTH & SCIENCE 2025-I\nBölüm Adı: Quantum Technologies: The Revolution Shaping The Future Of Health And Science, GENÇ SEVDANUR, Yayın Yeri: Efe Akademi, Editör: KAFADAR HÜSEYİN, Sayfa sayısı: 322, ISBN: 978-625-392-498-0"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     }
+    ]
+   },
+   {
+    "kod": "C-11",
+    "baslik": "Fakültemizde 2025 yılında ulusal bilimsel kongrelerde sunulan (Sözlü veya poster) bildiri bilgileri aşağıdadır:",
+    "cols": null,
+    "liste": true,
+    "rows": [
+     {
+      "cells": [
+       "Partal Ertugrul, ŞEKER MUSTAFA, AKSÖZ AHMET, ÜNSAL EMRE, VURGEÇ Fatma Nur, TAŞDEMİR Tuğba Nur, PAT SUAT, AKTAR Koray, \"ATP-EMTP ile 34,5 kV Dağıtım Sistemlerinde Yıldırım Kaynaklı Aşırı Gerilimlerin Modellenmesi: Karaburun Bölgesi Örneği\", GÜÇ SİSTEMLERİ KONFERANSI IV, 05.11.2025, Ankara, TÜRKİYE. (Tam metin bildiri)"
+      ],
+      "kisiler": [
+       "unsal-emre"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "ALPKIRAY NECMETTİN, KUVAT GÜLTEKİN, \"Türkiye Cumhuriyeti Devlet Demiryolları Lojistik Merkezlerinde Manevra Planlamasının Optimizasyonu\", ULTZK 2025 14. Ulusal Lojistik ve Tedarik Zinciri Kongresi, 22.05.2025, Kütahya, TÜRKİYE. (Özet bildiri)"
+      ],
+      "kisiler": [
+       "kuvat-gultekin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "CEYLAN MUSTAFA FURKAN, \"Artificial Intelligence Applications for Fish Age Estimation and Sustainable Fisheries Management\", International Balkan Agriculture Congress (IBAC 2025), 15.10.2025, Balıkesir, TÜRKİYE, 16-16. (Özet bildiri)"
+      ],
+      "kisiler": [
+       "ceylan-mustafa-furkan"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     }
+    ]
+   },
+   {
+    "kod": "C-12",
+    "baslik": "Fakültemizde 2025 yılında uluslararası bilimsel kongrelerde sunulan (Sözlü veya poster) bildiri bilgileri aşağıdadır:",
+    "cols": null,
+    "liste": true,
+    "rows": [
+     {
+      "cells": [
+       "GENÇ SEVDANUR, CEYLAN MUSTAFA FURKAN, İSTANBULLU AYHAN, \"Software Unit Test Automaon with LLM-Based Generave AI: Evaluang Test Quality through Code Coverage and Edge-Case Analysis\", 10. Uluslararası Bilgi​sayar Bilimleri ve Mühendisliği ​Konferansı (UBMK 2025) 10th International Conference on Computer Science and Engineering (UBMK), 17.09.2025, İstanbul, TÜRKİYE. (Tam metin bildiri)"
+      ],
+      "kisiler": [
+       "istanbullu-ayhan",
+       "genc-sevdanur",
+       "ceylan-mustafa-furkan"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "KAVUT SELÇUK, CEYLAN MUSTAFA FURKAN, Karadeniz Faruk, \"DDoS Detection in Network Traffic Using LightGBM: A Study on the CICIDS2018 Dataset\", 9th International Symposium on Innovative Approaches in Smart Technologies (ISAS), 27.06.2025. (Tam metin bildiri)"
+      ],
+      "kisiler": [
+       "kavut-selcuk",
+       "ceylan-mustafa-furkan"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Malamaki Kyriaki-Nefeli D., Barzegkar-Ntovom Georgios A., Panidis Serafeim, Gatou Stefania-Vaia P., Paterakis Fotis-Konstantinos, Moraitis Ioannis P., ŞEKER MUSTAFA, AKSÖZ AHMET, OYUCU SAADİN, ÜNSAL EMRE, \"Hybrid HVAC–HVDC Grids: Review on Techno-Economic, Societal, and Regulatory Aspects\", 2025 IEEE International Conference on Environment and Electrical Engineering and 2025 IEEE Industrial and Commercial Power Systems Europe (EEEIC / I&CPS Europe), 15.07.2025, YUNANİSTAN. (Tam metin bildiri)"
+      ],
+      "kisiler": [
+       "unsal-emre"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "AKKUŞ HİLMİ TUNAHAN, ÖZCAN MEHMET, GENÇ SEVDANUR, \"KUANTUM FİNANS ALANINDA ORTAYA ÇIKAN EĞİLİMLER: WEB OF SCIENCE VERİLERİNİ KULLANARAK BİBLİYOMETRİK BİR ARAŞTIRMA\", 4. Uluslararası Sigortacılık, Bankacılık ve Finans Sempozyumu, 03.10.2025, Balıkesir, TÜRKİYE. (Özet bildiri)"
+      ],
+      "kisiler": [
+       "ozcan-mehmet",
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "ÇİLOĞLUGİL BİROL, EZİRMİK ABDURRAHİM HÜSEYİN, \"Instrument Recognition via ResNet Deep Learning Architecture Through MFCC Feature Extraction\", International Conference on Nonlinear Science and Complexity (NSC 2025), 04.08.2025, BREZİLYA. (Özet bildiri)"
+      ],
+      "kisiler": [
+       "ezirmik-abdurrahim-huseyin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "CEYLAN MUSTAFA FURKAN, DALKILIÇ GÖKHAN, ÖZCANHAN MEHMET HİLAL, \"Comparative Evaluation of Cloud-Edge Security Architectures for Ddos Detection\", 2025 18th International Conference on Information Security and Cryptology (ISCTürkiye), 22.10.2025, Ankara, TÜRKİYE, 122-127. (Tam metin bildiri)"
+      ],
+      "kisiler": [
+       "ceylan-mustafa-furkan"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     }
+    ]
+   },
+   {
+    "kod": "C-13",
+    "baslik": "Fakültemizdeki 2025 yılındaki patent bilgileri aşağıdadır",
+    "cols": null,
+    "liste": true,
+    "rows": []
+   },
+   {
+    "kod": "C-14",
+    "baslik": "Fakültemizde 2025 Yılında Teknokent / Teknokent dışındaki şirketlerde görev alan öğretim elemanı bilgileri aşağıdadır:",
+    "cols": [
+     "Öğretim Üyesinin Soyadı, Adı",
+     "Şirketin İsmi",
+     "Ar-Ge Projesi İle Desteklendiyse Destekleyen Kurum",
+     "Görevi (Danışman, Yürütücü, Teknik Personel vb.)",
+     "Sektör Adı"
+    ],
+    "liste": false,
+    "rows": [
+     {
+      "cells": [
+       "Doç. Dr. Hüseyin GÜNEŞ",
+       "MECHASIM TEKNOLOJİ ANONİM ŞİRKETİ",
+       "",
+       "Mobil Oyun Programlama (Ortak)",
+       "Ortağı olduğum mobil oyun geliştirme firmasından, yönetim, ekip liderliği ve programlama faaliyetleri yürütüyorum."
+      ],
+      "kisiler": [
+       "gunes-huseyin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": "YÖK 'üniversite dışı deneyim' kaydından alındı; doğrulanmalı."
+     },
+     {
+      "cells": [
+       "Doç. Dr. Hüseyin GÜNEŞ",
+       "Balıkesir Üniversitesi Teknoloji Geliştirme Bölgesi Yönetici A.Ş",
+       "",
+       "Proje ve İş Geliştirme Müdürü",
+       "Balıkesir Teknokent’te proje ve iş geliştirme müdürü olarak görev alıyorum."
+      ],
+      "kisiler": [
+       "gunes-huseyin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": "YÖK 'üniversite dışı deneyim' kaydından alındı; doğrulanmalı."
+     },
+     {
+      "cells": [
+       "Dr. Öğr. Üyesi Kamil TOPAL",
+       "TRK Teknoloji A. Ş.",
+       "",
+       "Yapay Zeka Birimi Direktörü",
+       "Yapay Zeka biriminde çalışan 6-10 kişi arasında değişen birim yöneticiliği"
+      ],
+      "kisiler": [
+       "topal-kamil"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": "YÖK 'üniversite dışı deneyim' kaydından alındı; doğrulanmalı."
+     }
+    ]
+   },
+   {
+    "kod": "C-16",
+    "baslik": "Fakültemiz öğretim elemanları tarafından 2025 yılında devam eden danışmanlık bilgileri (kamu / özel sektör vb. danışmanlıkları) aşağıdadır:",
+    "cols": [
+     "Öğretim Üyesinin Soyadı, Adı",
+     "Danışmanlık Verilen Kurum (Kamu/Özel Sektör)"
+    ],
+    "liste": false,
+    "rows": []
+   },
+   {
+    "kod": "Ek-1",
+    "baslik": "2025 yılında yönetilen lisansüstü tezler (şablonda yok, ek bilgi):",
+    "cols": [
+     "Tez",
+     "Öğrenci",
+     "Tür",
+     "Durum",
+     "Danışman"
+    ],
+    "liste": false,
+    "rows": [
+     {
+      "cells": [
+       "Yapay Zekâ Yöntemleri ile Gayrimenkul Değeri Tahmini",
+       "Bünyamin ŞENGÜL",
+       "Yüksek Lisans",
+       "Devam Ediyor",
+       "Prof. Dr. Ayhan İSTANBULLU"
+      ],
+      "kisiler": [
+       "istanbullu-ayhan"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Yapay zeka ve görüntülü işleme yöntemleriyle fitness takip uygulaması geliştirilmesi",
+       "Ilgar MAMEDOV",
+       "Yüksek Lisans",
+       "Devam Ediyor",
+       "Doç. Dr. Hüseyin GÜNEŞ"
+      ],
+      "kisiler": [
+       "gunes-huseyin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Video Oyunlarında Rakip Konumunu Tahmin Eden Yapay Zeka Geliştirilmesi: League of Legends Uygulaması",
+       "Ömer Faruk ÇIKGEL",
+       "Yüksek Lisans",
+       "Devam Ediyor",
+       "Doç. Dr. Hüseyin GÜNEŞ"
+      ],
+      "kisiler": [
+       "gunes-huseyin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Artımlı popülasyon ateşböceği optimizasyon algoritması",
+       "Murat İŞMAN",
+       "Yüksek Lisans",
+       "Tamamlandı",
+       "Dr. Öğr. Üyesi Gültekin KUVAT"
+      ],
+      "kisiler": [
+       "kuvat-gultekin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     }
+    ]
+   },
+   {
+    "kod": "Ek-2",
+    "baslik": "2025 yılında yürütülen dergi editörlükleri ve hakemlikler (şablonda yok, ek bilgi):",
+    "cols": [
+     "Dergi / Yayın",
+     "Görev",
+     "Kişi",
+     "Ayrıntı"
+    ],
+    "liste": false,
+    "rows": [
+     {
+      "cells": [
+       "TÜBİTAK TEYDEB Proje Öneri Değerlendirmesi",
+       "Proje Hakemliği",
+       "Prof. Dr. Selçuk KAVUT",
+       "TÜBİTAK PROJESİ, 02.11.2025 / 24.11.2025"
+      ],
+      "kisiler": [
+       "kavut-selcuk"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     }
+    ]
+   },
+   {
+    "kod": "Ek-3",
+    "baslik": "2025 yılında süren idari görevler (kişi görünümü):",
+    "cols": [
+     "Görev",
+     "Birim",
+     "Başlangıç",
+     "Bitiş"
+    ],
+    "liste": false,
+    "rows": [
+     {
+      "cells": [
+       "Fakülte Kurulu Üyeliği",
+       "BALIKESİR ÜNİVERSİTESİ / MÜHENDİSLİK FAKÜLTESİ",
+       "2024",
+       "devam ediyor"
+      ],
+      "kisiler": [
+       "istanbullu-ayhan"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Anabilim Dalı Başkanı",
+       "BALIKESİR ÜNİVERSİTESİ / MÜHENDİSLİK FAKÜLTESİ / BİLGİSAYAR MÜHENDİSLİĞİ BÖLÜMÜ",
+       "2016",
+       "devam ediyor"
+      ],
+      "kisiler": [
+       "istanbullu-ayhan"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Bölüm Başkanı",
+       "BALIKESİR ÜNİVERSİTESİ / MÜHENDİSLİK FAKÜLTESİ / BİLGİSAYAR MÜHENDİSLİĞİ BÖLÜMÜ",
+       "2006",
+       "devam ediyor"
+      ],
+      "kisiler": [
+       "istanbullu-ayhan"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Yönetim Kurulu Üyeliği",
+       "BALIKESİR ÜNİVERSİTESİ / BİLGİ İŞLEM UYGULAMA VE ARAŞTIRMA MERKEZİ",
+       "2023",
+       "2026"
+      ],
+      "kisiler": [
+       "aydin-fatih"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Bölüm Başkanı",
+       "BALIKESİR ÜNİVERSİTESİ / REKTÖRLÜK / ENFORMATİK BÖLÜMÜ",
+       "2017",
+       "devam ediyor"
+      ],
+      "kisiler": [
+       "gunes-huseyin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Bölüm Başkan Yardımcısı",
+       "BALIKESİR ÜNİVERSİTESİ / MÜHENDİSLİK FAKÜLTESİ / BİLGİSAYAR MÜHENDİSLİĞİ BÖLÜMÜ",
+       "2025",
+       "2026"
+      ],
+      "kisiler": [
+       "kahraman-abdulgani"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Dekan Yardımcısı",
+       "BALIKESİR ÜNİVERSİTESİ / MÜHENDİSLİK FAKÜLTESİ",
+       "2025",
+       "devam ediyor"
+      ],
+      "kisiler": [
+       "kuvat-gultekin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Kalite Komisyon Üyeliği",
+       "BALIKESİR ÜNİVERSİTESİ / MÜHENDİSLİK FAKÜLTESİ / BİLGİSAYAR MÜHENDİSLİĞİ BÖLÜMÜ",
+       "2024",
+       "devam ediyor"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Müdek Komisyonu",
+       "BALIKESİR ÜNİVERSİTESİ / MÜHENDİSLİK FAKÜLTESİ / BİLGİSAYAR MÜHENDİSLİĞİ BÖLÜMÜ",
+       "2024",
+       "devam ediyor"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Bölüm Başkan Yardımcısı",
+       "BALIKESİR ÜNİVERSİTESİ / MÜHENDİSLİK FAKÜLTESİ / BİLGİSAYAR MÜHENDİSLİĞİ BÖLÜMÜ",
+       "2024",
+       "devam ediyor"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     }
+    ]
+   },
+   {
+    "kod": "Ek-4",
+    "baslik": "2024-2025 ve 2025-2026 akademik yıllarında verilen dersler (kişi görünümü):",
+    "cols": [
+     "Ders",
+     "Dönem",
+     "Düzey",
+     "Dil",
+     "Saat"
+    ],
+    "liste": false,
+    "rows": [
+     {
+      "cells": [
+       "Algoritma Analizi",
+       "2024-2025",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "aydin-fatih"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Bilgisayar Mühendisliği Tasarımı",
+       "2024-2025",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "aydin-fatih"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Bitirme Projesi",
+       "2024-2025",
+       "Lisans",
+       "Türkçe",
+       "4"
+      ],
+      "kisiler": [
+       "aydin-fatih"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Veri Yapıları ve Algoritmalar",
+       "2024-2025",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "aydin-fatih"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "İleri Algoritma Analizi",
+       "2024-2025",
+       "Yüksek Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "aydin-fatih"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "İleri Programlama",
+       "2024-2025",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "aydin-fatih"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "İşletim Sistemleri",
+       "2024-2025",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "aydin-fatih"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Algoritma Analizi",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "aydin-fatih"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Bilgisayar Mühendisliği Tasarımı",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "aydin-fatih"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Bitirme Projesi",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "4"
+      ],
+      "kisiler": [
+       "aydin-fatih"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Veri Yapıları ve Algoritmalar",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "aydin-fatih"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Örüntü Tanıma",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "aydin-fatih"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "İleri Algoritma Analizi",
+       "2025-2026",
+       "Yüksek Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "aydin-fatih"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "İleri Algoritma Analizi",
+       "2025-2026",
+       "Yüksek Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "aydin-fatih"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "İleri Programlama",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "aydin-fatih"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Arayüz Tasarımı",
+       "2024-2025",
+       "Lisans",
+       "Türkçe",
+       "4"
+      ],
+      "kisiler": [
+       "gunes-huseyin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Bilgisayar Grafikleri",
+       "2024-2025",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "gunes-huseyin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Bilgisayar Mühendisliği Tasarımı",
+       "2024-2025",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "gunes-huseyin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Bitirme Projesi",
+       "2024-2025",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "gunes-huseyin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Derin Öğrenme ile Görüntü İşleme",
+       "2024-2025",
+       "Yüksek Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "gunes-huseyin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Görüntü İşleme",
+       "2024-2025",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "gunes-huseyin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Python Programlama",
+       "2024-2025",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "gunes-huseyin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Web Grafik Tasarım",
+       "2024-2025",
+       "Lisans",
+       "Türkçe",
+       "4"
+      ],
+      "kisiler": [
+       "gunes-huseyin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "İleri İnternet Programlama",
+       "2024-2025",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "gunes-huseyin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "İnternet Programlama",
+       "2024-2025",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "gunes-huseyin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "ISG2",
+       "2024-2025",
+       "Lisans",
+       "Türkçe",
+       "2"
+      ],
+      "kisiler": [
+       "kahraman-abdulgani"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Derin Ogrenme",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "kahraman-abdulgani"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "ISG1",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "2"
+      ],
+      "kisiler": [
+       "kahraman-abdulgani"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "ISG2",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "2"
+      ],
+      "kisiler": [
+       "kahraman-abdulgani"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "ISG2",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "2"
+      ],
+      "kisiler": [
+       "kahraman-abdulgani"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Makine Ogrenmesi",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "kahraman-abdulgani"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Medikal Bilisim",
+       "2025-2026",
+       "Yüksek Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "kahraman-abdulgani"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Yapay Sinir Aglari",
+       "2025-2026",
+       "Yüksek Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "kahraman-abdulgani"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "BL5009 Yazılım Tasarım Desenleri ve Mimarileri",
+       "2024-2025",
+       "Yüksek Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "unsal-emre"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "BLG5000 Uzmanlık Alan Dersi",
+       "2024-2025",
+       "Yüksek Lisans",
+       "Türkçe",
+       "5"
+      ],
+      "kisiler": [
+       "unsal-emre"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "BLG5000 Uzmanlık Alan Dersi",
+       "2024-2025",
+       "Yüksek Lisans",
+       "Türkçe",
+       "5"
+      ],
+      "kisiler": [
+       "unsal-emre"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "BLG5999 Seminer Dersi",
+       "2024-2025",
+       "Yüksek Lisans",
+       "Türkçe",
+       "2"
+      ],
+      "kisiler": [
+       "unsal-emre"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "BİL204 Bilgisayar Mimarisi",
+       "2024-2025",
+       "Lisans",
+       "Türkçe",
+       "4"
+      ],
+      "kisiler": [
+       "unsal-emre"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "EEM103 Bilgisayar Programlamaya Giriş",
+       "2024-2025",
+       "Lisans",
+       "Türkçe",
+       "2"
+      ],
+      "kisiler": [
+       "unsal-emre"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "MKT304 Bilgisayar Mimarisi",
+       "2024-2025",
+       "Lisans",
+       "Türkçe",
+       "4"
+      ],
+      "kisiler": [
+       "unsal-emre"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "MKT305 Algılayıcılar ve Aktüatörler",
+       "2024-2025",
+       "Lisans",
+       "Türkçe",
+       "4"
+      ],
+      "kisiler": [
+       "unsal-emre"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "MKT4010 Bilgisayar Mimarisi",
+       "2024-2025",
+       "Lisans",
+       "Türkçe",
+       "4"
+      ],
+      "kisiler": [
+       "unsal-emre"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "SVN5009 Kablosuz Algılayıcı Ağlar",
+       "2024-2025",
+       "Yüksek Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "unsal-emre"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "YPZ5006 Yüksek Başarımlı Hesaplama",
+       "2024-2025",
+       "Yüksek Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "unsal-emre"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "BL5009 Yazılım Tasarım Desenleri ve Mimarileri",
+       "2025-2026",
+       "Yüksek Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "unsal-emre"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "BLG5000 Uzmanlık Alan Dersi",
+       "2025-2026",
+       "Yüksek Lisans",
+       "Türkçe",
+       "5"
+      ],
+      "kisiler": [
+       "unsal-emre"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "BLG5000 Uzmanlık Alan Dersi",
+       "2025-2026",
+       "Yüksek Lisans",
+       "Türkçe",
+       "5"
+      ],
+      "kisiler": [
+       "unsal-emre"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "BLG5999 Seminer Dersi",
+       "2025-2026",
+       "Yüksek Lisans",
+       "Türkçe",
+       "2"
+      ],
+      "kisiler": [
+       "unsal-emre"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "EEM417S Gömülü Sistemler",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "unsal-emre"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "MKT304 Bilgisayar Mimarisi",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "4"
+      ],
+      "kisiler": [
+       "unsal-emre"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "MKT305 Algılayıcılar ve Aktüatörler",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "4"
+      ],
+      "kisiler": [
+       "unsal-emre"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "MKT4010 Bilgisayar Mimarisi",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "4"
+      ],
+      "kisiler": [
+       "unsal-emre"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "YPZ5006 Yüksek Başarımlı Hesaplama",
+       "2025-2026",
+       "Yüksek Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "unsal-emre"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Bilgisayar Mühendisliği Tasarımı",
+       "2024-2025",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "kuvat-gultekin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Bilgisayar Mühendisliğine Giriş",
+       "2024-2025",
+       "Lisans",
+       "Türkçe",
+       "2"
+      ],
+      "kisiler": [
+       "kuvat-gultekin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Bitirme Projesi",
+       "2024-2025",
+       "Lisans",
+       "Türkçe",
+       "4"
+      ],
+      "kisiler": [
+       "kuvat-gultekin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Metasezgisel Algoritmalar",
+       "2024-2025",
+       "Yüksek Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "kuvat-gultekin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Paralel Programlama",
+       "2024-2025",
+       "Yüksek Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "kuvat-gultekin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Programlama I",
+       "2024-2025",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "kuvat-gultekin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Programlama II",
+       "2024-2025",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "kuvat-gultekin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Programlama Lab I",
+       "2024-2025",
+       "Lisans",
+       "Türkçe",
+       "2"
+      ],
+      "kisiler": [
+       "kuvat-gultekin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Programlama Lab II",
+       "2024-2025",
+       "Lisans",
+       "Türkçe",
+       "2"
+      ],
+      "kisiler": [
+       "kuvat-gultekin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Bilgisayar Mühendisliği Tasarımı",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "kuvat-gultekin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Bilgisayar Mühendisliğine Giriş",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "2"
+      ],
+      "kisiler": [
+       "kuvat-gultekin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Bitirme Projesi",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "4"
+      ],
+      "kisiler": [
+       "kuvat-gultekin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Metasezgisel Algoritmalar",
+       "2025-2026",
+       "Yüksek Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "kuvat-gultekin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Programlama I",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "kuvat-gultekin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Programlama II",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "kuvat-gultekin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Programlama Lab I",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "2"
+      ],
+      "kisiler": [
+       "kuvat-gultekin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Programlama Lab II",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "2"
+      ],
+      "kisiler": [
+       "kuvat-gultekin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "İşletim Sistemleri",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "ozcan-mehmet"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Bilgisayar Mühendisliği Tasarımı",
+       "2024-2025",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Bitirme Projesi",
+       "2024-2025",
+       "Lisans",
+       "Türkçe",
+       "4"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Biyoinformatiğe Giriş",
+       "2024-2025",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Görsel Programlama - A",
+       "2024-2025",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Görsel Programlama - B",
+       "2024-2025",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Nesneye Yönelik Programlama",
+       "2024-2025",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Programlama Lab I (A)",
+       "2024-2025",
+       "Lisans",
+       "Türkçe",
+       "2"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Uygulamalı Makine Öğrenmesi",
+       "2024-2025",
+       "Yüksek Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Veritabanı Yönetim Sistemleri",
+       "2024-2025",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Yazılım Mühendisliği",
+       "2024-2025",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Bilgisayar Mühendisliği Tasarımı",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Bitirme Projesi",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "4"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Biyoinformatiğe Giriş",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Görsel Programlama",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Kuantum Hesaplama ve Uygulamaları",
+       "2025-2026",
+       "Yüksek Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Uygulamalı Makine Öğrenmesi",
+       "2025-2026",
+       "Yüksek Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Veritabanı Yönetim Sistemleri",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Yazılım Mühendisliği",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "İşletmede Mesleki Eğitim",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "30"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Elektronik Devreler Laboratuvarı",
+       "2024-2025",
+       "Lisans",
+       "Türkçe",
+       "2"
+      ],
+      "kisiler": [
+       "ceylan-mustafa-furkan"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Sayısal Tasarım Laboratuvarı",
+       "2024-2025",
+       "Lisans",
+       "Türkçe",
+       "2"
+      ],
+      "kisiler": [
+       "ceylan-mustafa-furkan"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Elektronik Devreler Laboratuvarı",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "2"
+      ],
+      "kisiler": [
+       "ceylan-mustafa-furkan"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Sayısal Tasarım Laboratuvarı",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "2"
+      ],
+      "kisiler": [
+       "ceylan-mustafa-furkan"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     }
+    ]
+   }
+  ],
+  "2026": [
+   {
+    "kod": "C-1",
+    "baslik": "Fakültemizde 2026 yılında Balıkesir Üniversitesi BAP Koordinatörlüğü tarafından desteklenip devam eden projeler aşağıda verilmiştir:",
+    "cols": [
+     "Proje No",
+     "Projenin Adı",
+     "Proje Ekibinin Soyadı, Adı, Görevi (Yürütücü, Araştırıcı, Danışman)",
+     "Başlangıç Tarihi",
+     "Bütçesi (TL)"
+    ],
+    "liste": false,
+    "rows": [
+     {
+      "cells": [
+       "",
+       "Çok Değişkenli Sensör Verilerinde Klasik ve Kuantum Makine Öğrenmesi Yaklaşımlarının Arıza Kestirim Başarısı Üzerine Bir İnceleme",
+       "Dr. Öğr. Üyesi Sevdanur GENÇ (Yürütücü), Şirin Gülten ÇELİKASLAN (Araştırmacı)",
+       "27.02.2026",
+       "66.560,00"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": "Bitiş tarihi girilmemiş."
+     },
+     {
+      "cells": [
+       "",
+       "Balıkesir İlinde Diyabet Riskinin Makine Öğrenimi ve Kuantum Makine Öğrenimi Yöntemleri ile Tahmin Edilmesi",
+       "Dr. Öğr. Üyesi Sevdanur GENÇ (Yürütücü)",
+       "27.11.2025",
+       "121000"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": "Bitiş tarihi girilmemiş."
+     }
+    ]
+   },
+   {
+    "kod": "C-2",
+    "baslik": "Fakültemizde Balıkesir Üniversitesi BAP Koordinatörlüğü tarafından desteklenip 2026 yılında tamamlanan proje bilgileri aşağıdadır:",
+    "cols": [
+     "Proje No",
+     "Projenin Adı",
+     "Proje Ekibinin Soyadı, Adı, Görevi (Yürütücü, Araştırıcı, Danışman)",
+     "Başlangıç / Bitiş Tarihi",
+     "Bütçesi (TL)"
+    ],
+    "liste": false,
+    "rows": [
+     {
+      "cells": [
+       "",
+       "Derin Öğrenme Algoritmaları kullanılarak Elektrolüminesans Görüntüleri ile Fotovoltaik Hücrelerde Kusur Tespiti",
+       "Faruk ÖZEL (Araştırmacı), Prof. Dr. Ayhan İSTANBULLU (Danışman)",
+       "29.04.2024 / 04.02.2026",
+       "45000"
+      ],
+      "kisiler": [
+       "istanbullu-ayhan"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": "Yürütücü bilgisi kaynakta yok; yürütücünün kurumu doğrulanmalı."
+     },
+     {
+      "cells": [
+       "",
+       "Makine Öğrenmesi Yöntemleri ile Kripto Varlık Piyasalarında Fiyat Balonlarının Tahmini",
+       "Fatma Feyza AKYOL (Araştırmacı), Prof. Dr. Ayhan İSTANBULLU (Danışman)",
+       "19.06.2024 / 04.02.2026",
+       "30000"
+      ],
+      "kisiler": [
+       "istanbullu-ayhan"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": "Yürütücü bilgisi kaynakta yok; yürütücünün kurumu doğrulanmalı."
+     },
+     {
+      "cells": [
+       "",
+       "DERİN ÇEKME SÜRECİ İLE ŞEKİLLENDİRİLEN SACLARDA TEMASSIZ ÇATLAK TESPİTİ İÇİN YENİ BİR OPTİK ÖLÇÜM SİSTEMİ",
+       "Yavuz EGE (Yürütücü), Doç. Dr. Hüseyin GÜNEŞ (Araştırmacı), Hakan ÇITAK (Araştırmacı), Sabri BIÇAKÇI (Araştırmacı), Mustafa ÇORAMIK (Araştırmacı)",
+       "06.05.2024 / 05.09.2026",
+       "99900"
+      ],
+      "kisiler": [
+       "gunes-huseyin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     }
+    ]
+   },
+   {
+    "kod": "C-3",
+    "baslik": "Fakültemizde BAP Koordinatörlüğü dışında diğer ulusal kurumlar tarafından desteklenip 2026 yılında devam eden ve proje yürütücüsünün Balıkesir Üniversitesi’nde olduğu proje bilgileri aşağıdadır:",
+    "cols": [
+     "Proje No",
+     "Projenin Adı",
+     "Proje Ekibinin Soyadı, Adı, Görevi (Yürütücü, Araştırıcı, Danışman)",
+     "Başlangıç Tarihi",
+     "Bütçesi (TL)"
+    ],
+    "liste": false,
+    "rows": [
+     {
+      "cells": [
+       "",
+       "Yapay Zeka Destekli Astronomi Asistanı: ZTF Veri Akışında Anomali Tespiti ve Doğal Dil ile Sorgulama",
+       "Gülheda KIZILHAN (Yürütücü), Dr. Öğr. Üyesi Sevdanur GENÇ (Danışman)",
+       "13.05.2026",
+       "9000"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": "Destekleyen: TÜBİTAK PROJESİ (Tübitak 2209). Bitiş tarihi girilmemiş. Yürütücünün kurumu kaynakta yok; BAUN varsayıldı. TÜBİTAK 2209 öğrenci projesi."
+     },
+     {
+      "cells": [
+       "",
+       "PanCanSee: Tıbbi Görüntülerden Pankreas Kanseri Tespiti için Yapay Zekâ Tabanlı Web Platformu Geliştirilmesi",
+       "Ecrin YETİM (Yürütücü), Ahmet Furkan TOPRAK (Araştırmacı), Dr. Öğr. Üyesi Sevdanur GENÇ (Danışman)",
+       "13.05.2026",
+       "9000"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": "Destekleyen: TÜBİTAK PROJESİ (Tübitak 2209). Bitiş tarihi girilmemiş. Yürütücünün kurumu kaynakta yok; BAUN varsayıldı. TÜBİTAK 2209 öğrenci projesi."
+     },
+     {
+      "cells": [
+       "",
+       "Bilim Söyleşileri Konuşmacı 2026 - 910451",
+       "Dr. Öğr. Üyesi Sevdanur GENÇ (Eğitmen)",
+       "12.02.2026",
+       "25.000"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": "Destekleyen: TÜBİTAK PROJESİ. Bitiş tarihi girilmemiş. Yürütücü bilgisi kaynakta yok; yürütücünün kurumu doğrulanmalı."
+     }
+    ]
+   },
+   {
+    "kod": "C-4",
+    "baslik": "Fakültemizde BAP Koordinatörlüğü dışında diğer ulusal kurumlar tarafından desteklenip 2026 yılında tamamlanan ve proje yürütücüsünün Balıkesir Üniversitesi’nde olduğu proje bilgileri aşağıdadır:",
+    "cols": [
+     "Proje No",
+     "Projenin Adı",
+     "Proje Ekibinin Soyadı, Adı, Görevi (Yürütücü, Araştırıcı, Danışman)",
+     "Başlangıç Tarihi / Bitiş Tarihi",
+     "Bütçesi (TL)"
+    ],
+    "liste": false,
+    "rows": [
+     {
+      "cells": [
+       "",
+       "Balıkesir Milli Mücadele Dönemi'nin Sanal Gerçeklik Teknolojisi ile Canlandırılması",
+       "Dr. Öğr. Üyesi Sevdanur GENÇ (Danışman)",
+       "15.04.2025 / 15.01.2026",
+       "6000"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": "Destekleyen: TÜBİTAK PROJESİ (Tübitak 2209). Yürütücü bilgisi kaynakta yok; yürütücünün kurumu doğrulanmalı. TÜBİTAK 2209 öğrenci projesi."
+     },
+     {
+      "cells": [
+       "",
+       "Yapay Zeka Destekli Meme Kanseri Tespiti: Mamografi Görüntülerinde YOLO Modeli Uygulaması",
+       "Dr. Öğr. Üyesi Sevdanur GENÇ (Danışman)",
+       "15.04.2025 / 15.01.2026",
+       "6000"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": "Destekleyen: TÜBİTAK PROJESİ (Tübitak 2209). Yürütücü bilgisi kaynakta yok; yürütücünün kurumu doğrulanmalı. TÜBİTAK 2209 öğrenci projesi."
+     },
+     {
+      "cells": [
+       "",
+       "Skolyoz Hastaları için Özgün Bir Veri Seti ve Yapay Zeka Uygulamaları: YOLO ve CNN Modellerinin Karşılaştırılması",
+       "Dr. Öğr. Üyesi Sevdanur GENÇ (Danışman)",
+       "15.04.2025 / 15.01.2026",
+       "6000"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": "Destekleyen: TÜBİTAK PROJESİ (Tübitak 2209). Yürütücü bilgisi kaynakta yok; yürütücünün kurumu doğrulanmalı. TÜBİTAK 2209 öğrenci projesi."
+     }
+    ]
+   },
+   {
+    "kod": "C-5",
+    "baslik": "Fakültemizde 2026 yılında devam eden ve proje yürütücüsünün Balıkesir Üniversitesi dışındaki kurumlarda olduğu proje bilgileri.",
+    "cols": [
+     "Destekleyen kuruluş",
+     "Program",
+     "Projenin Adı",
+     "Proje Ekibinin Soyadı- Adı, Görevi (Yürütücü, Araştırıcı, Danışman)",
+     "Başlangıç Tarihi / Bitiş Tarihi",
+     "Bütçesi (TL)"
+    ],
+    "liste": false,
+    "rows": [
+     {
+      "cells": [
+       "Yükseköğretim Kurumu (BAP)",
+       "",
+       "Nörogörüntüler Kullanarak Alzheimer ve Hafif Bilişsel Bozukluk Hastalıklarını Erken Tespit Eden bir Derin Öğrenme Çerçevesi: DeepBrain (A Deep Learning Framework for Early Detection of Alzheimer and Mild Cognitive Impairment Diseases Using Neuroimages: DeepBrain)",
+       "Rukiye KARAKIŞ (Yürütücü), Kali GÜRKAHRAMAN (Araştırmacı), Burhanettin ÇİĞDEM (Araştırmacı), Dr. Öğr. Üyesi Emre ÜNSAL (Araştırmacı)",
+       "22.02.2023 / 21.02.2026",
+       "261605"
+      ],
+      "kisiler": [
+       "unsal-emre"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Uluslararası İkili İşbirliği Programları",
+       "",
+       "Şebeke Planlama Ve Operasyonları Için Dijital Süreç İkiz Entegrasyonu Yoluyla Dağıtım Şebekelerinde Karar Verme Sürecinin Geliştirilmesi",
+       "Ahmet AKSÖZ (Yürütücü), Saadin OYUCU (Araştırmacı), Mustafa ŞEKER (Araştırmacı), Dr. Öğr. Üyesi Emre ÜNSAL (Araştırmacı)",
+       "01.04.2024 / 01.04.2026",
+       "1778896 EUR"
+      ],
+      "kisiler": [
+       "unsal-emre"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     }
+    ]
+   },
+   {
+    "kod": "C-6",
+    "baslik": "Fakültemizde 2026 yılında SCI, SCI-Expanded, SSCI ve AHCI kapsamındaki indekslerde yayımlanan makale bilgileri aşağıdadır:",
+    "cols": null,
+    "liste": true,
+    "rows": [
+     {
+      "cells": [
+       "ABDUSALOMOV AKMALBEK, Abdixalilov Ulmasjon, Uljaev Erkin, Sevinov Jasur, Sarsembayeva Talshyn, İSTANBULLU AYHAN, Umirzakova Sabina, Avazov Kuldoshbay (2026). A Computational Model of an Intelligent Optical Inspection and Sorting System for Apples Based on Color and Surface Quality. Algorithms, 19, 1-19. https://doi.org/10.3390/a19121024 [SCI]"
+      ],
+      "kisiler": [
+       "istanbullu-ayhan"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "İSTANBULLU AYHAN, TAŞCI MUSTAFA (2026). Layer-specific parallelization for FPGA-based convolutional neural network accelerators: Performance and resource evaluation. JOURNAL OF ELECTRICAL ENGINEERING-ELEKTROTECHNICKY CASOPIS, 77(3). https://doi.org/10.2478/jee-2026-0021 [SCI]"
+      ],
+      "kisiler": [
+       "istanbullu-ayhan"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "ABDUSALOMOV AKMALBEK, Mukhiddinov Mukhriddin, İSTANBULLU AYHAN (2026). A Prosody-Guided Multi-Stream Framework for Universal Detection of AI-Synthesized Speech across Codec and Vocoder Domains. Computers, Materials & Continua, 88(1). https://doi.org/10.32604/cmc.2026.080444 [SCI]"
+      ],
+      "kisiler": [
+       "istanbullu-ayhan"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "AYDIN FATİH (2026). Unsupervised feature selection through preservation of locality relation. International Journal of Machine Learning and Cybernetics, 17(2). https://doi.org/10.1007/s13042-025-02919-z [SCI-Expanded]"
+      ],
+      "kisiler": [
+       "aydin-fatih"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "ÇORAMIK MUSTAFA, GÜNEŞ HÜSEYİN, ÇITAK HAKAN, BIÇAKÇI SABRİ, EGE YAVUZ (2026). Detection of subsurface cracks in marble: application of artificial intelligence based on ultrasonic technique. Nondestructive Testing and Evaluation, 41(9), 5916-5936. https://doi.org/10.1080/10589759.2025.2560596 [SCI-Expanded]"
+      ],
+      "kisiler": [
+       "gunes-huseyin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "KAHRAMAN ABDULGANİ (2026). What Can Be Known When a Mining Injury Is Reported? Temporal Availability and Severity Prediction in 24 Years of MSHA Records. Applied Sciences, 16. https://doi.org/10.3390/app162311851 [SCI-Expanded]"
+      ],
+      "kisiler": [
+       "kahraman-abdulgani"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "KARAKIŞ RUKİYE, GÜRKAHRAMAN KALİ, ÜNSAL EMRE, ATEŞ VOLKAN (2026). Metaheuristic-driven optimization of ensemble deep learning model for image manipulation classification. PEERJ COMPUTER SCIENCE, 12. https://doi.org/10.7717/peerj-cs.3811 [SCI-Expanded]"
+      ],
+      "kisiler": [
+       "unsal-emre"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "ÜNSAL EMRE, CANBAZ OKTAY, DURAN ZEKERİYA (2026). Machine learning-based lithological mapping from ASTER remote-sensing imagery in the Sivas basin with complex due to salt tectonics. Carbonates and Evaporites, 41. https://doi.org/10.1007/s13146-026-01240-2 [SCI-Expanded]"
+      ],
+      "kisiler": [
+       "unsal-emre"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "TÜLEK ABDULLAH, KUVAT GÜLTEKİN (2026). A high-performance computing-based multi-island distributed migrating birds optimization algorithm implemented using MPI. Journal of Computational and Applied Mathematics, 477. https://doi.org/10.1016/j.cam.2025.117145 [SCI-Expanded]"
+      ],
+      "kisiler": [
+       "kuvat-gultekin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "CEYLAN MUSTAFA FURKAN, DALKILIÇ GÖKHAN (2026). Explainable and Edge-Deployable Machine Learning for Fine-Grained DoS/DDoS Detection in IoT Networks. Sensors, 26. https://doi.org/10.3390/s26247771 [SCI-Expanded]"
+      ],
+      "kisiler": [
+       "ceylan-mustafa-furkan"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     }
+    ]
+   },
+   {
+    "kod": "C-7",
+    "baslik": "Fakültemizde 2026 yılında SCI, SCI-Expanded, SSCI ve AHCI kapsamı dışındaki diğer uluslararası indekslerde (Alan indeksi vb.) yayımlanan makale bilgileri aşağıdadır:",
+    "cols": null,
+    "liste": true,
+    "rows": [
+     {
+      "cells": [
+       "Ege Burak, GÜNEŞ HÜSEYİN, ÇITAK HAKAN, BIÇAKÇI SABRİ, ÇORAMIK MUSTAFA, EGE YAVUZ (2026). Material Design, Fiber Architecture, and Structural Applications in Ultra-High-Performance Concrete: A Critical Review on Mechanical Behavior, Durability, and Sustainability. Journal of Building Construction and Planning Research, 14(4), 184-221. https://doi.org/10.4236/jbcpr.2026.144009 [Diğer endeksler]"
+      ],
+      "kisiler": [
+       "gunes-huseyin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "GÜNEŞ HÜSEYİN, Ege Burak, ÇITAK HAKAN, ÇORAMIK MUSTAFA, BIÇAKÇI SABRİ, EGE YAVUZ (2026). An Industrial Standard in Weak Magnetic Field Sensing: A Comprehensive Review of KMZ51 AMR Sensor from Theory to Application. Journal of Electromagnetic Analysis and Applications, 18, 113-140. https://doi.org/10.4236/jemaa.2026.187007 [Diğer endeksler]"
+      ],
+      "kisiler": [
+       "gunes-huseyin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "ÇITAK HAKAN, GÜNEŞ HÜSEYİN, Ege Burak, EGE YAVUZ, ÇORAMIK MUSTAFA, BIÇAKÇI SABRİ (2026). Crack Detection in Engineering Materials: A Systematic Review Based on Physical Principles. Journal of Electromagnetic Analysis and Applications, 18(3). https://doi.org/10.4236/jemaa.2026.183003 [Diğer endeksler]"
+      ],
+      "kisiler": [
+       "gunes-huseyin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "ÇITAK HAKAN, GÜNEŞ HÜSEYİN, BIÇAKÇI SABRİ, ÇORAMIK MUSTAFA, EGE YAVUZ (2026). Investigation of the Effects of Geometric Parameters on Cogging Torque and Efficiency in Brushless DC Motors. Journal of Electromagnetic Analysis and Applications, 18(2), 29-43. https://doi.org/10.4236/jemaa.2026.182002 [Diğer endeksler]"
+      ],
+      "kisiler": [
+       "gunes-huseyin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "GENÇ SEVDANUR (2026). Are Whole-Brain Virtual Twins Personal? Evidence from Open Connectome Data and a Bibliometric Review including Türkiye. Journal of Computational Bioengineering and Clinical Medicine. https://doi.org/10.56158/jcbcm [Diğer endeksler]"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Oğuz Dilara, GENÇ SEVDANUR, Sönmez Özlem Şevval (2026). YOLOv8-Based Automatic Lesion Detection in Breast Ultrasound Images: A Reproducible Evaluation on a Small and Imbalanced Dataset. Journal of Computational Optimization & Scientific Machine Learning, 1(1), 1-15. https://doi.org/10.56158/jcosml.2026.1.1.2 [Endekste taranmıyor]"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "HAKAY Cennet Büşra, GENÇ SEVDANUR (2026). Comparative Analysis of Random Forest and Artificial Neural Network Models for Network Traffic Anomaly Detection on the NSL-KDD Dataset. Journal of Computational Optimization & Scientific Machine Learning, 1(1), 39-50. https://doi.org/10.56158/jcosml.2026.1.1.1 [Endekste taranmıyor]"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "EZİRMİK ABDURRAHİM HÜSEYİN (2026). Makine Öğrenmesi Yöntemleriyle Ses Tabanlı Drone Tespiti. Harran Üniversitesi Mühendislik Dergisi, 11(4). https://doi.org/10.46578/humder.2006588 [Alan endeksleri]"
+      ],
+      "kisiler": [
+       "ezirmik-abdurrahim-huseyin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "EZİRMİK ABDURRAHİM HÜSEYİN (2026). MIDI-Based Music Generation via Gated Recurrent Units. Journal of Computational Optimization & Scientific Machine Learning, 1(2), 17-29. https://doi.org/10.56158/jcosml.2026.1.02.9 [Diğer endeksler]"
+      ],
+      "kisiler": [
+       "ezirmik-abdurrahim-huseyin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "CEYLAN MUSTAFA FURKAN (2026). Retrieval-Augmented Generation for Cybersecurity Analysis: A Focused Narrative Review and Security-Controlled Workflow. Journal of Computational Optimization & Scientific Machine Learning, 1(1), 51-66. https://doi.org/10.56158/jcosml.2026.1.1.7 [Diğer endeksler]"
+      ],
+      "kisiler": [
+       "ceylan-mustafa-furkan"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     }
+    ]
+   },
+   {
+    "kod": "C-8",
+    "baslik": "Fakültemizde 2026 yılında Ulakbim TR dizin kapsamında yayımlanan makale bilgileri aşağıdadır:",
+    "cols": null,
+    "liste": true,
+    "rows": [
+     {
+      "cells": [
+       "GÜVEN ASLIHAN, EZİRMİK ABDURRAHİM HÜSEYİN, CEYLAN MUSTAFA FURKAN, AYDIN FATİH (2026). Derin Sinir Ağı Mimarileri ile Alzheimer Hastalığı MR Görüntülerinin Evre Sınıflandırılması. Mühendislik bilimleri ve araştırmaları dergisi (Online), 8(1), 93-103. https://doi.org/10.46387/bjesr.1869200 [TR DİZİN]"
+      ],
+      "kisiler": [
+       "aydin-fatih",
+       "ezirmik-abdurrahim-huseyin",
+       "ceylan-mustafa-furkan"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "CANBAY TAYYİP, ÖZTÜRK AHMET EREN, EZİRMİK ABDURRAHİM HÜSEYİN, KUVAT GÜLTEKİN (2026). Deep Learning and Fuzzy Logic-Based Hybrid Framework for Aerial Object Tracking. Black Sea Journal of Engineering and Science, 9(1), 404-414. https://doi.org/10.34248/bsengineering.1822165 [TR DİZİN]"
+      ],
+      "kisiler": [
+       "kuvat-gultekin",
+       "ezirmik-abdurrahim-huseyin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Yetim Ecrin, TOPRAK Ahmet Furkan, GENÇ SEVDANUR (2026). Pancreatic Cancer Diagnosis from Computed Tomography Images Via Multi-Instance Learning and Attention Mechanism-Based Deep Convolutional Neural Networks. Gazi Journal of Engineering Sciences. https://doi.org/10.30855/gmbd [TR DİZİN]"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "GENÇ SEVDANUR (2026). Flight Delay Prediction and Sector Capacity Optimisation in Turkish Airspace: Tabular, Sequence-Based and Hybrid Machine Learning Models with a Quantum-Inspired QUBO Approach. Gazi Journal of Engineering Sciences. https://doi.org/10.30855/gmbd [TR DİZİN]"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "EZİRMİK ABDURRAHİM HÜSEYİN, ÇİLOĞLUGİL BİROL (2026). A multi-feature approach for musical instrument classification using machine learning. Balıkesir Üniversitesi Fen Bilimleri Enstitüsü Dergisi, 28(1), 299-312. https://doi.org/10.25092/baunfbed.1706872 [TR DİZİN]"
+      ],
+      "kisiler": [
+       "ezirmik-abdurrahim-huseyin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "EZİRMİK ABDURRAHİM HÜSEYİN (2026). Video Oyun Satışlarının Tahmininde Denetimli Öğrenme Yöntemlerinin Karşılaştırmalı Analizi. Sinop Üniversitesi Fen Bilimleri Dergisi, 11(2). https://doi.org/10.33484/sinopfbd.1917864 [TR DİZİN]"
+      ],
+      "kisiler": [
+       "ezirmik-abdurrahim-huseyin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     }
+    ]
+   },
+   {
+    "kod": "C-9",
+    "baslik": "Fakültemiz öğretim elamanları tarafından 2026 yılında gerçekleştirilen ulusal kitap editörlüğü ve / veya bölüm yazarlığı bilgileri aşağıdadır:",
+    "cols": null,
+    "liste": true,
+    "rows": [
+     {
+      "cells": [
+       "Kuantum Hesaplama ve Programlama: Matematiksel Temeller ve Uygulamalı Araçlar ile Qiskit 2.0, Cirq ve QuTiP\nGENÇ SEVDANUR, Yayın Yeri: Holistence Publications Yayınları, Sayfa sayısı: 340, ISBN: 978-625-392-549-9"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Bidge Yayınları\nBölüm Adı: Sağlıkta Yapay Zeka Entegrasyonu: Klinik Uygulamalar, Veri Eğemenliği ve Eğitimde Dönüşüm, GENÇ SEVDANUR, Türkoğlu Nefise, Yayın Yeri: Bidge Yayınları, Sayfa sayısı: 1, ISBN: 1"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     }
+    ]
+   },
+   {
+    "kod": "C-10",
+    "baslik": "Biriminiz öğretim elamanları tarafından 2026 yılında gerçekleştirilen uluslararası kitap editörlüğü ve / veya bölüm yazarlığı bilgileri aşağıdadır:",
+    "cols": null,
+    "liste": true,
+    "rows": [
+     {
+      "cells": [
+       "Yapay Zekâ ve Dijital Teknolojilerde Güncel Araştırmalar: Algoritmalar, Görüntü İşleme Ve Akıllı Uygulamalar\nBölüm Adı: UYDU GÖRÜNTÜSÜ VERİ SETLERİNDE BENZERLİK TESPİTİ İÇİN HİBRİT SİSTEM, Kurç Mustafa, İSTANBULLU AYHAN, Yayın Yeri: Bidge Yayınevi, Editör: GÜLBANDILAR EYYÜP, Sayfa sayısı: 306, ISBN: 978-625-5057-86-0"
+      ],
+      "kisiler": [
+       "istanbullu-ayhan"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Bilişim Sistemleri ve Bilgisayar Bilimlerinde Yapay Zekâ: Kuramsal Temeller ve İleri Yaklaşımlar\nBölüm Adı: YAPAY ZEKÂ DESTEKLİ OTOMATİK GAYRİMENKUL DEĞERLEME: KURAMSAL TEMELLER VE KARAR DESTEK YAKLAŞIMI, ŞENGÜL BÜNYAMİN, İSTANBULLU AYHAN, Yayın Yeri: Vizetek, Editör: ÖZÇİFT AKIN, Sayfa sayısı: 190, ISBN: 978-625-382-324-5"
+      ],
+      "kisiler": [
+       "istanbullu-ayhan"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "HEALTH & SCIENCE 2026-I\nBölüm Adı: Machine Learning And Artificial Intelligence Applications In Parkinson’s Disease: A Comprehensive Review Of The Last Decade, GENÇ SEVDANUR, Yayın Yeri: Efe Akademi, Editör: KAFADAR HÜSEYİN, Sayfa sayısı: 320, ISBN: 978-625-392-859-9"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Computational Intelligence, Optimization and Control Techniques in Engineering Sciences\nBölüm Adı: Physics-Informed Neural Networks: Fundamental Principles and Their Use in Geothermal Gradient Modelling, GENÇ SEVDANUR, Yayın Yeri: Ideal Kultur Akademi, Sayfa sayısı: 300, ISBN: 978-625-5540-34-8"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Sağlık Turizminde Veri Bilimi ve Yapay Zeka\nBölüm Adı: Sağlık Turizminde Kuantum Yapay Zeka ve Hesaplama Yaklaşımları: Teori, Uygulama ve Gelecek Öngörüleri, GENÇ SEVDANUR, Yayın Yeri: Detay Yayıncılık, Editör: KÖSE Gamze, KÖSE UTKU, Sayfa sayısı: 500, ISBN: 978-625-8822-26-7"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Sağlık Turizminde Veri Bilimi ve Yapay Zeka\nBölüm Adı: Sağlık Turizminde Veri Bilimi ve Makine Öğrenmesi: Regresyon, Sınıflandırma ve Kümeleme Ekseninde Gelecek Projeksiyonları, GENÇ SEVDANUR, Yayın Yeri: Detay Yayıncılık, Editör: KÖSE Gamze, KÖSE UTKU, Sayfa sayısı: 500, ISBN: 978-625-8822-26-7"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Bilişim Sistemleri ve Bilgisayar Bilimlerinde Yapay Zekâ: Kuramsal Temeller ve İleri Yaklaşımlar Artificial Intelligence in Information Systems and Computer Science Theoretical Foundations and Advanced Approaches\nBölüm Adı: Robotik Sistemler ve Otonom Araçlarda Bilgisayar Bilimleri Uygulamaları - Applications of Computer Science in Robotic Systems and Autonomous Vehicles, GENÇ SEVDANUR, ÇELİKASLAN ŞİRİN GÜLTEN, Yayın Yeri: Vizetek Yayıncılık, Editör: ÖZÇİFT AKIN, Sayfa sayısı: 200, ISBN: https://doi.org/10.54637/vizetek.9786253823245"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Bilişim Sistemleri ve Bilgisayar Bilimlerinde Yapay Zekâ: Kuramsal Temeller ve İleri Yaklaşımlar - Artificial Intelligence in Information Systems and Computer Science Theoretical Foundations and Advanced Approache\nBölüm Adı: Artificial Intelligence Integration In The Internet of Things (IoT) and Intelligent Systems, GENÇ SEVDANUR, ÇELİKASLAN ŞİRİN GÜLTEN, Yayın Yeri: Vizetek Yayıncılık, Editör: ÖZÇİFT AKIN, Sayfa sayısı: 200, ISBN: https://doi.org/10.54637/vizetek.9786253823245"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Yapay Zekâ ve Veri Analitiğinde İstatiksel Temeller ve Uygulamalar\nBölüm Adı: Sağlık ve Biyoinformatikte Yapay Zeka Uygulamaları - Applications of Artificial Intelligence in Healthcare and Bioinformatics, GENÇ SEVDANUR, Yayın Yeri: Vizetek Yayıncılık, Sayfa sayısı: 200, ISBN: https://doi.org/10.54637/vizetek.9786253822491"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     }
+    ]
+   },
+   {
+    "kod": "C-11",
+    "baslik": "Fakültemizde 2026 yılında ulusal bilimsel kongrelerde sunulan (Sözlü veya poster) bildiri bilgileri aşağıdadır:",
+    "cols": null,
+    "liste": true,
+    "rows": [
+     {
+      "cells": [
+       "GENÇ SEVDANUR, ÇELİKASLAN ŞİRİN GÜLTEN, \"Comparison of Classical Machine Learning and Quantum Machine Learning in Industrial Fault Detection: An Examination on the NASA Turbofan Dataset - Endüstriyel Arıza Tespitinde Klasik Makine Öğrenmesi ve Kuantum Makine Öğrenmesi Karşılaştırması: NASA Turbofan Veri Seti Üzerine Bir İnceleme\", Trakya Üniversiteler Birliği 9. Lisansüstü Öğrenci Kongresi TUBLOK 2026, 14.05.2026, Balıkesir, TÜRKİYE, 135-136. (Özet bildiri)"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     }
+    ]
+   },
+   {
+    "kod": "C-12",
+    "baslik": "Fakültemizde 2026 yılında uluslararası bilimsel kongrelerde sunulan (Sözlü veya poster) bildiri bilgileri aşağıdadır:",
+    "cols": null,
+    "liste": true,
+    "rows": [
+     {
+      "cells": [
+       "DAĞLI FURKAN ENES, CEYLAN MUSTAFA FURKAN, AYDIN FATİH, \"Temporal Convolutional Networks for Electrical Power Forecasting in Micro Gas Turbine\", 2026 34th Signal Processing and Communications Applications Conference (SIU), 07.07.2026, İstanbul, TÜRKİYE, 1-4. (Tam metin bildiri)"
+      ],
+      "kisiler": [
+       "aydin-fatih",
+       "ceylan-mustafa-furkan"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "MAMEDOV ILGAR, GÜNEŞ HÜSEYİN, \"Tek Referans Videodan Çevrimiçi Faz Hizalama ile Telerehabilitasyon Egzersizlerinde Doğruluk Değerlendirmesi ve Tekrar Sayımı\", II. INTERNATIONAL SCIENTIFIC RESEARCH CONGRESS, 28.11.2026, Konya, TÜRKİYE. (Tam metin bildiri)"
+      ],
+      "kisiler": [
+       "gunes-huseyin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "GÜNEŞ HÜSEYİN, PALABIYIK SERKAN, Ege Burak, \"TRANSFORMING ARCHITECTURAL ELEMENTS INTO VECTOR-BASED AND CAD-COMPATIBLE DATA THROUGH OPEN-OCABULARY SEGMENTATION IN ARCHITECTURAL IMAGES\", 9th INTERNATIONAL CAPPADOCIA SCIENTIFIC RESEARCH CONGRESS, 03.07.2026, 791-799. (Tam metin bildiri)"
+      ],
+      "kisiler": [
+       "gunes-huseyin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "ÇİÇEK NEVFEL EMRE, GÜNEŞ HÜSEYİN, \"GERÇEK ZAMANLI KONUŞMADAN TÜRK İŞARET DİLİNE (TİD) KURAL TABANLI VE MORFOLOJİK SÖZDİSİMSEL DÖNÜMÜŞ MODÜLÜ\", ASES 3ND INTERNATIONAL KIRKLARELI CONGRESS ON SCIENTIFIC STUDIES, 27.11.2026, Kırklareli, TÜRKİYE. (Tam metin bildiri)"
+      ],
+      "kisiler": [
+       "gunes-huseyin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "GÜNEŞ HÜSEYİN, PALABIYIK SERKAN, Ege Burak, \"CONTEXT-PRESERVING ARCHITECTURAL STYLE TRANSFORMATION IN URBAN IMAGES USING SEGMENTATION-GUIDED GENERATIVE AI\", 9th INTERNATIONAL CAPPADOCIA SCIENTIFIC RESEARCH CONGRESS, 03.07.2026, Nevşehir, TÜRKİYE, 800-802. (Özet bildiri)"
+      ],
+      "kisiler": [
+       "gunes-huseyin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "KAHRAMAN ABDULGANİ, \"A Comparative Review of Open-Source Libraries for Concept Drift Detection in Data Streams: MOA, River, CapyMOA, and Frouros\", 2026 10th International Symposium on Multidisciplinary Studies and Innovative Technologies (ISMSIT) 2026-12-01 | Conference paper, 13.11.2026, TÜRKİYE. (Tam metin bildiri)"
+      ],
+      "kisiler": [
+       "kahraman-abdulgani"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "GENÇ SEVDANUR, ÇELİKASLAN ŞİRİN GÜLTEN, \"Comparative Analysis of Classical Machine Learning and Quantum Machine Learning on the NASA C-MAPSS Turbofan Engine Dataset: A Comprehensive Experimental Evaluation Focused on Fault Detection (FD001–FD004)\", 11th International Conference on Computer Science and Engineering (UBMK 2026), 19.08.2026, İstanbul, TÜRKİYE. (Tam metin bildiri)"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "GENÇ SEVDANUR, ÇELİKASLAN ŞİRİN GÜLTEN, \"A Fair Comparison of Quantum and Classical Machine Learning for Predictive Maintenance on the AI4I 2020 Dataset\", 10th International Artificial Intelligence and Data Processing Symposium (IDAP 2026), 05.09.2026, İstanbul, TÜRKİYE. (Tam metin bildiri)"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "GENÇ SEVDANUR, \"QUBO-Based QAOA Gene Selection in Alzheimer's Disease: A Quantum-Classical Comparative Study on GEO GSE48350 Real Data\", 10th International Artificial Intelligence and Data Processing Symposium (IDAP 2026), 05.09.2026, İstanbul, TÜRKİYE. (Tam metin bildiri)"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "GENÇ SEVDANUR, \"Modelling of Geothermal Gradient Distribution in the Balıkesir Region via Physics-Informed Neural Networks (PINNs)\", The 4th International Conference on Applied Mathematics in Engineering (ICAME'26), 02.09.2026, Balıkesir, TÜRKİYE. (Tam metin bildiri)"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "GENÇ SEVDANUR, ŞAHİN Hüseyin, \"Quantum Machine Learning in Renewable Energy Systems: A Literature Review on QNN, VQC, and QAOA Applications - Yenilenebilir Enerji Sistemlerinde Kuantum Makine Öğrenimi: QNN, VQC ve QAOA Uygulamalarına İlişkin Bir Literatür İncelemesi\", 1. International R&D, Design and Innovation Conference (REDin ’26), 15.05.2026, Bursa, TÜRKİYE, 71-83. (Tam metin bildiri)"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "GENÇ SEVDANUR, Şahin Hüseyin, \"Power Forecasting in Floating Photovoltaic Systems: A Comparative Analysis of Classical Machine Learning and Quantum Machine Learning Approaches Over the Balıkesir Region\", 11th International Conference on Computer Science and Engineering (UBMK 2026), 18.08.2026, İstanbul, TÜRKİYE. (Tam metin bildiri)"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "CEYLAN MUSTAFA FURKAN, ÖZER MEHMET, Çakıl İlhan, BALIKOĞLU FATİH, \"Kompozit Laminatların Mekanik Tepkilerinin Tahmininde Makine Öğrenmesi Algoritmalarının Karşılaştırmalı Analizi\", 8th International ÜSKÜDAR Scientific Research Congress, 28.11.2026, İstanbul, TÜRKİYE, 248-264. (Tam metin bildiri)"
+      ],
+      "kisiler": [
+       "ceylan-mustafa-furkan"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "KARAKOÇ DOĞANCAN, DALKILIÇ GÖKHAN, CEYLAN MUSTAFA FURKAN, \"AI Agent-Assisted Lightweight Intrusion Detection for IoT Devices\", 2026 8th International Congress on Human-Computer Interaction, Optimization and Robotic Applications (ICHORA), 21.05.2026, ANKARA, TÜRKİYE. (Tam metin bildiri)"
+      ],
+      "kisiler": [
+       "ceylan-mustafa-furkan"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Bakhrieva Khurshida, İSTANBULLU AYHAN, CEYLAN MUSTAFA FURKAN, \"POWER GENERATION FORECASTING BASED ON MACHINE LEARNING MODELS\", Sustainable Development and Green Technologies in Higher Education: International Experience and Innovative Solutions, 21.09.2026, Taşkent, ÖZBEKİSTAN, 251-255. (Tam metin bildiri)"
+      ],
+      "kisiler": [
+       "ceylan-mustafa-furkan"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     }
+    ]
+   },
+   {
+    "kod": "C-13",
+    "baslik": "Fakültemizdeki 2026 yılındaki patent bilgileri aşağıdadır",
+    "cols": null,
+    "liste": true,
+    "rows": []
+   },
+   {
+    "kod": "C-14",
+    "baslik": "Fakültemizde 2026 Yılında Teknokent / Teknokent dışındaki şirketlerde görev alan öğretim elemanı bilgileri aşağıdadır:",
+    "cols": [
+     "Öğretim Üyesinin Soyadı, Adı",
+     "Şirketin İsmi",
+     "Ar-Ge Projesi İle Desteklendiyse Destekleyen Kurum",
+     "Görevi (Danışman, Yürütücü, Teknik Personel vb.)",
+     "Sektör Adı"
+    ],
+    "liste": false,
+    "rows": [
+     {
+      "cells": [
+       "Doç. Dr. Hüseyin GÜNEŞ",
+       "MECHASIM TEKNOLOJİ ANONİM ŞİRKETİ",
+       "",
+       "Mobil Oyun Programlama (Ortak)",
+       "Ortağı olduğum mobil oyun geliştirme firmasından, yönetim, ekip liderliği ve programlama faaliyetleri yürütüyorum."
+      ],
+      "kisiler": [
+       "gunes-huseyin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": "YÖK 'üniversite dışı deneyim' kaydından alındı; doğrulanmalı."
+     },
+     {
+      "cells": [
+       "Doç. Dr. Hüseyin GÜNEŞ",
+       "Balıkesir Üniversitesi Teknoloji Geliştirme Bölgesi Yönetici A.Ş",
+       "",
+       "Proje ve İş Geliştirme Müdürü",
+       "Balıkesir Teknokent’te proje ve iş geliştirme müdürü olarak görev alıyorum."
+      ],
+      "kisiler": [
+       "gunes-huseyin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": "YÖK 'üniversite dışı deneyim' kaydından alındı; doğrulanmalı."
+     },
+     {
+      "cells": [
+       "Dr. Öğr. Üyesi Kamil TOPAL",
+       "TRK Teknoloji A. Ş.",
+       "",
+       "Yapay Zeka Birimi Direktörü",
+       "Yapay Zeka biriminde çalışan 6-10 kişi arasında değişen birim yöneticiliği"
+      ],
+      "kisiler": [
+       "topal-kamil"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": "YÖK 'üniversite dışı deneyim' kaydından alındı; doğrulanmalı."
+     }
+    ]
+   },
+   {
+    "kod": "C-16",
+    "baslik": "Fakültemiz öğretim elemanları tarafından 2026 yılında devam eden danışmanlık bilgileri (kamu / özel sektör vb. danışmanlıkları) aşağıdadır:",
+    "cols": [
+     "Öğretim Üyesinin Soyadı, Adı",
+     "Danışmanlık Verilen Kurum (Kamu/Özel Sektör)"
+    ],
+    "liste": false,
+    "rows": []
+   },
+   {
+    "kod": "Ek-1",
+    "baslik": "2026 yılında yönetilen lisansüstü tezler (şablonda yok, ek bilgi):",
+    "cols": [
+     "Tez",
+     "Öğrenci",
+     "Tür",
+     "Durum",
+     "Danışman"
+    ],
+    "liste": false,
+    "rows": [
+     {
+      "cells": [
+       "PIC Simülasyonunda Fizik Bilgili Vekil Modeller ve Makine Öğrenmesi Yöntemlerinin Karşılaştırılması",
+       "İsmail Emre BAYIRLI",
+       "Yüksek Lisans",
+       "Devam Ediyor",
+       "Prof. Dr. Ayhan İSTANBULLU"
+      ],
+      "kisiler": [
+       "istanbullu-ayhan"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Makine Öğrenmesinde Veri Gizliliği ve Mahremiyet Koruyucu Yaklaşımlar",
+       "Nazmi KORÜK",
+       "Yüksek Lisans",
+       "Devam Ediyor",
+       "Prof. Dr. Selçuk KAVUT"
+      ],
+      "kisiler": [
+       "kavut-selcuk"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "MATLAB Ortamında Merkezi Derin Pekiştirmeli Öğrenme ile Sürü Robot Sistemlerinde Görev Paylaşımı ve Koordinasyon",
+       "Büşra MERT KURT",
+       "Yüksek Lisans",
+       "Devam Ediyor",
+       "Doç. Dr. Fatih AYDIN"
+      ],
+      "kisiler": [
+       "aydin-fatih"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "MRI verilerinden alzheimer hastalığının tanısında en iyi derin öğrenme mimarilerinin keşfedilmesi",
+       "Aslıhan GÜVEN",
+       "Yüksek Lisans",
+       "Tamamlandı",
+       "Doç. Dr. Fatih AYDIN"
+      ],
+      "kisiler": [
+       "aydin-fatih"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Çok Ajanlı Büyük Dil Modelleri için Dinamik Ağırlıklı Konsensüs Protokolünün Geliştirilmesi",
+       "Furkan Enes DAĞLI",
+       "Yüksek Lisans",
+       "Devam Ediyor",
+       "Doç. Dr. Fatih AYDIN"
+      ],
+      "kisiler": [
+       "aydin-fatih"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "DOĞAL KONUŞMADAN İŞARET DİLİ ANİMASYONUNA: GERÇEK ZAMANLI ÇEVİRİ SİSTEMİ TASARIMI",
+       "Nevfel Emre ÇİÇEK",
+       "Yüksek Lisans",
+       "Devam Ediyor",
+       "Doç. Dr. Hüseyin GÜNEŞ"
+      ],
+      "kisiler": [
+       "gunes-huseyin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Patlayıcı Madde İmha Uzmanları için Akıllı Gözlük Tabanlı, Yapay Zekâ Destekli Mühimmat Tanıma ve Güvenlik Asistanı",
+       "Elbruz Nart ŞURUH",
+       "Yüksek Lisans",
+       "Devam Ediyor",
+       "Doç. Dr. Hüseyin GÜNEŞ"
+      ],
+      "kisiler": [
+       "gunes-huseyin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Büyük Dil Modeli Tabanlı Çoklu Ajanlarla Pazar Yeri Operasyon Yönetimi: Diş Hekimliği Ürünleri Örneğinde Simülasyon Tabanlı Bir Değerlendirme",
+       "İbrahim Furkan ÖZKAN",
+       "Yüksek Lisans",
+       "Devam Ediyor",
+       "Doç. Dr. Hüseyin GÜNEŞ"
+      ],
+      "kisiler": [
+       "gunes-huseyin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "İlaç İsrafının Önlenmesi ve Sürdürülebilir Sağlık Hizmetleri için Dijital Platform ve Hastane Temelli Bir Model",
+       "Emine KORÜK",
+       "Yüksek Lisans",
+       "Devam Ediyor",
+       "Dr. Öğr. Üyesi Abdulgani KAHRAMAN"
+      ],
+      "kisiler": [
+       "kahraman-abdulgani"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Yüksek Başarımlı Hesaplama Tabanlı Dağıtık Sistemlerde Yapay Zeka Yöntemlerinin Performans Analizi",
+       "Yiğit KALAY",
+       "Yüksek Lisans",
+       "Devam Ediyor",
+       "Dr. Öğr. Üyesi Gültekin KUVAT"
+      ],
+      "kisiler": [
+       "kuvat-gultekin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Makine Öğrenmesi Algoritmaları Kullanılarak Kişiselleştirilmiş Yemek Tarifi Öneri Sisteminin Geliştirilmesi",
+       "Öykü BİÇKİCİ",
+       "Yüksek Lisans",
+       "Devam Ediyor",
+       "Dr. Öğr. Üyesi Sevdanur GENÇ"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Çok Değişkenli Sensör Verilerinde Klasik ve Kuantum Makine Öğrenmesi Yaklaşımlarının Arıza Kestirim Başarısı Üzerine Bir İnceleme",
+       "Şirin Gülten ÇELİKASLAN",
+       "Yüksek Lisans",
+       "Devam Ediyor",
+       "Dr. Öğr. Üyesi Sevdanur GENÇ"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Kuantum Makine Öğrenmesinin Yenilenebilir Enerji Güç Tahmininde Uygulanabilirliğinin Değerlendirilmesi: FPV Sistemleri Üzerine Bir İnceleme",
+       "Hüseyin ŞAHİN",
+       "Yüksek Lisans",
+       "Devam Ediyor",
+       "Dr. Öğr. Üyesi Sevdanur GENÇ"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     }
+    ]
+   },
+   {
+    "kod": "Ek-2",
+    "baslik": "2026 yılında yürütülen dergi editörlükleri ve hakemlikler (şablonda yok, ek bilgi):",
+    "cols": [
+     "Dergi / Yayın",
+     "Görev",
+     "Kişi",
+     "Ayrıntı"
+    ],
+    "liste": false,
+    "rows": [
+     {
+      "cells": [
+       "Romaya Journal",
+       "Editörlük",
+       "Dr. Öğr. Üyesi Sevdanur GENÇ",
+       "Scopus, Dergipark, 15.01.2026"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     }
+    ]
+   },
+   {
+    "kod": "Ek-3",
+    "baslik": "2026 yılında süren idari görevler (kişi görünümü):",
+    "cols": [
+     "Görev",
+     "Birim",
+     "Başlangıç",
+     "Bitiş"
+    ],
+    "liste": false,
+    "rows": [
+     {
+      "cells": [
+       "Fakülte Kurulu Üyeliği",
+       "BALIKESİR ÜNİVERSİTESİ / MÜHENDİSLİK FAKÜLTESİ",
+       "2024",
+       "devam ediyor"
+      ],
+      "kisiler": [
+       "istanbullu-ayhan"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Anabilim Dalı Başkanı",
+       "BALIKESİR ÜNİVERSİTESİ / MÜHENDİSLİK FAKÜLTESİ / BİLGİSAYAR MÜHENDİSLİĞİ BÖLÜMÜ",
+       "2016",
+       "devam ediyor"
+      ],
+      "kisiler": [
+       "istanbullu-ayhan"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Bölüm Başkanı",
+       "BALIKESİR ÜNİVERSİTESİ / MÜHENDİSLİK FAKÜLTESİ / BİLGİSAYAR MÜHENDİSLİĞİ BÖLÜMÜ",
+       "2006",
+       "devam ediyor"
+      ],
+      "kisiler": [
+       "istanbullu-ayhan"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Fakülte Yönetim Kurulu Üyeliği",
+       "BALIKESİR ÜNİVERSİTESİ / MÜHENDİSLİK FAKÜLTESİ",
+       "2026",
+       "devam ediyor"
+      ],
+      "kisiler": [
+       "aydin-fatih"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Yönetim Kurulu Üyeliği",
+       "BALIKESİR ÜNİVERSİTESİ / BİLGİ İŞLEM UYGULAMA VE ARAŞTIRMA MERKEZİ",
+       "2023",
+       "2026"
+      ],
+      "kisiler": [
+       "aydin-fatih"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Bölüm Başkanı",
+       "BALIKESİR ÜNİVERSİTESİ / REKTÖRLÜK / ENFORMATİK BÖLÜMÜ",
+       "2017",
+       "devam ediyor"
+      ],
+      "kisiler": [
+       "gunes-huseyin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Bölüm Başkan Yardımcısı",
+       "BALIKESİR ÜNİVERSİTESİ / MÜHENDİSLİK FAKÜLTESİ / BİLGİSAYAR MÜHENDİSLİĞİ BÖLÜMÜ",
+       "2025",
+       "2026"
+      ],
+      "kisiler": [
+       "kahraman-abdulgani"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Dekan Yardımcısı",
+       "BALIKESİR ÜNİVERSİTESİ / MÜHENDİSLİK FAKÜLTESİ",
+       "2025",
+       "devam ediyor"
+      ],
+      "kisiler": [
+       "kuvat-gultekin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Kalite Komisyon Üyeliği",
+       "BALIKESİR ÜNİVERSİTESİ / MÜHENDİSLİK FAKÜLTESİ / BİLGİSAYAR MÜHENDİSLİĞİ BÖLÜMÜ",
+       "2024",
+       "devam ediyor"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Müdek Komisyonu",
+       "BALIKESİR ÜNİVERSİTESİ / MÜHENDİSLİK FAKÜLTESİ / BİLGİSAYAR MÜHENDİSLİĞİ BÖLÜMÜ",
+       "2024",
+       "devam ediyor"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Bölüm Başkan Yardımcısı",
+       "BALIKESİR ÜNİVERSİTESİ / MÜHENDİSLİK FAKÜLTESİ / BİLGİSAYAR MÜHENDİSLİĞİ BÖLÜMÜ",
+       "2024",
+       "devam ediyor"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     }
+    ]
+   },
+   {
+    "kod": "Ek-4",
+    "baslik": "2025-2026 ve 2026-2027 akademik yıllarında verilen dersler (kişi görünümü):",
+    "cols": [
+     "Ders",
+     "Dönem",
+     "Düzey",
+     "Dil",
+     "Saat"
+    ],
+    "liste": false,
+    "rows": [
+     {
+      "cells": [
+       "Algoritma Analizi",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "aydin-fatih"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Bilgisayar Mühendisliği Tasarımı",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "aydin-fatih"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Bitirme Projesi",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "4"
+      ],
+      "kisiler": [
+       "aydin-fatih"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Veri Yapıları ve Algoritmalar",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "aydin-fatih"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Örüntü Tanıma",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "aydin-fatih"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "İleri Algoritma Analizi",
+       "2025-2026",
+       "Yüksek Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "aydin-fatih"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "İleri Algoritma Analizi",
+       "2025-2026",
+       "Yüksek Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "aydin-fatih"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "İleri Programlama",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "aydin-fatih"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Derin Ogrenme",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "kahraman-abdulgani"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "ISG1",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "2"
+      ],
+      "kisiler": [
+       "kahraman-abdulgani"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "ISG2",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "2"
+      ],
+      "kisiler": [
+       "kahraman-abdulgani"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "ISG2",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "2"
+      ],
+      "kisiler": [
+       "kahraman-abdulgani"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Makine Ogrenmesi",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "kahraman-abdulgani"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Medikal Bilisim",
+       "2025-2026",
+       "Yüksek Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "kahraman-abdulgani"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Yapay Sinir Aglari",
+       "2025-2026",
+       "Yüksek Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "kahraman-abdulgani"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "ISG1",
+       "2026-2027",
+       "Lisans",
+       "Türkçe",
+       "2"
+      ],
+      "kisiler": [
+       "kahraman-abdulgani"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Information Technologies",
+       "2026-2027",
+       "Lisans",
+       "İngilizce",
+       "2"
+      ],
+      "kisiler": [
+       "kahraman-abdulgani"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Makine Ogrenmesi",
+       "2026-2027",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "kahraman-abdulgani"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Yapay Sinir Aglari",
+       "2026-2027",
+       "Yüksek Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "kahraman-abdulgani"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "BL5009 Yazılım Tasarım Desenleri ve Mimarileri",
+       "2025-2026",
+       "Yüksek Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "unsal-emre"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "BLG5000 Uzmanlık Alan Dersi",
+       "2025-2026",
+       "Yüksek Lisans",
+       "Türkçe",
+       "5"
+      ],
+      "kisiler": [
+       "unsal-emre"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "BLG5000 Uzmanlık Alan Dersi",
+       "2025-2026",
+       "Yüksek Lisans",
+       "Türkçe",
+       "5"
+      ],
+      "kisiler": [
+       "unsal-emre"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "BLG5999 Seminer Dersi",
+       "2025-2026",
+       "Yüksek Lisans",
+       "Türkçe",
+       "2"
+      ],
+      "kisiler": [
+       "unsal-emre"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "EEM417S Gömülü Sistemler",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "unsal-emre"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "MKT304 Bilgisayar Mimarisi",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "4"
+      ],
+      "kisiler": [
+       "unsal-emre"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "MKT305 Algılayıcılar ve Aktüatörler",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "4"
+      ],
+      "kisiler": [
+       "unsal-emre"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "MKT4010 Bilgisayar Mimarisi",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "4"
+      ],
+      "kisiler": [
+       "unsal-emre"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "YPZ5006 Yüksek Başarımlı Hesaplama",
+       "2025-2026",
+       "Yüksek Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "unsal-emre"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Bilgisayar Mühendisliği Tasarımı",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "kuvat-gultekin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Bilgisayar Mühendisliğine Giriş",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "2"
+      ],
+      "kisiler": [
+       "kuvat-gultekin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Bitirme Projesi",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "4"
+      ],
+      "kisiler": [
+       "kuvat-gultekin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Metasezgisel Algoritmalar",
+       "2025-2026",
+       "Yüksek Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "kuvat-gultekin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Programlama I",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "kuvat-gultekin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Programlama II",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "kuvat-gultekin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Programlama Lab I",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "2"
+      ],
+      "kisiler": [
+       "kuvat-gultekin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Programlama Lab II",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "2"
+      ],
+      "kisiler": [
+       "kuvat-gultekin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "İşletim Sistemleri",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "ozcan-mehmet"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Bilgisayar Mühendisliği Tasarımı",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Bitirme Projesi",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "4"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Biyoinformatiğe Giriş",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Görsel Programlama",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Kuantum Hesaplama ve Uygulamaları",
+       "2025-2026",
+       "Yüksek Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Uygulamalı Makine Öğrenmesi",
+       "2025-2026",
+       "Yüksek Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Veritabanı Yönetim Sistemleri",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Yazılım Mühendisliği",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "İşletmede Mesleki Eğitim",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "30"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Bilgisayar Mühendisliği Tasarımı",
+       "2026-2027",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Biyoinformatiğe Giriş",
+       "2026-2027",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Kuantum Hesaplama ve Uygulamaları",
+       "2026-2027",
+       "Yüksek Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Veritabanı Yönetim Sistemleri - A",
+       "2026-2027",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Veritabanı Yönetim Sistemleri - B",
+       "2026-2027",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Yapay Zeka Temelleri",
+       "2026-2027",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Python Programlama",
+       "2026-2027",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "ezirmik-abdurrahim-huseyin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Elektronik Devreler Laboratuvarı",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "2"
+      ],
+      "kisiler": [
+       "ceylan-mustafa-furkan"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Sayısal Tasarım Laboratuvarı",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "2"
+      ],
+      "kisiler": [
+       "ceylan-mustafa-furkan"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     }
+    ]
+   }
+  ]
+ },
+ "yillar_akbis": {
+  "2025": [
+   {
+    "kod": "C-1",
+    "baslik": "Fakültemizde 2025 yılında Balıkesir Üniversitesi BAP Koordinatörlüğü tarafından desteklenip devam eden projeler aşağıda verilmiştir:",
+    "cols": [
+     "Proje No",
+     "Projenin Adı",
+     "Proje Ekibinin Soyadı, Adı, Görevi (Yürütücü, Araştırıcı, Danışman)",
+     "Başlangıç Tarihi",
+     "Bütçesi (TL)"
+    ],
+    "liste": false,
+    "rows": [
+     {
+      "cells": [
+       "",
+       "Derin Öğrenme Algoritmaları kullanılarak Elektrolüminesans Görüntüleri ile Fotovoltaik Hücrelerde Kusur Tespiti",
+       "Faruk ÖZEL (Araştırmacı), Prof. Dr. Ayhan İSTANBULLU (Danışman)",
+       "29.04.2024",
+       "45000"
+      ],
+      "kisiler": [
+       "istanbullu-ayhan"
+      ],
+      "kaynak": "YÖK + AKBİS",
+      "not": "Yürütücü bilgisi kaynakta yok; yürütücünün kurumu doğrulanmalı."
+     },
+     {
+      "cells": [
+       "",
+       "Makine Öğrenmesi Yöntemleri ile Kripto Varlık Piyasalarında Fiyat Balonlarının Tahmini",
+       "Fatma Feyza AKYOL (Araştırmacı), Prof. Dr. Ayhan İSTANBULLU (Danışman)",
+       "19.06.2024",
+       "30000"
+      ],
+      "kisiler": [
+       "istanbullu-ayhan"
+      ],
+      "kaynak": "YÖK + AKBİS",
+      "not": "Yürütücü bilgisi kaynakta yok; yürütücünün kurumu doğrulanmalı."
      },
      {
       "cells": [
@@ -35,20 +4441,6 @@
        "Kızılötesi görüntülerde derinlik tahmini (IR Depth Estimation)",
        "Prof. Dr. Ayhan İSTANBULLU (görevi belirtilmemiş)",
        "30.12.2024",
-       ""
-      ],
-      "kisiler": [
-       "istanbullu-ayhan"
-      ],
-      "kaynak": "AKBİS",
-      "not": "Bitiş tarihi girilmemiş. Yürütücü bilgisi kaynakta yok; yürütücünün kurumu doğrulanmalı."
-     },
-     {
-      "cells": [
-       "",
-       "Derin Öğrenme Algoritmaları kullanılarak Elektrolüminesans Görüntüleri ile Fotovoltaik Hücrelerde Kusur Tespiti",
-       "Prof. Dr. Ayhan İSTANBULLU (görevi belirtilmemiş)",
-       "29.04.2024",
        ""
       ],
       "kisiler": [
@@ -180,7 +4572,7 @@
        "ceylan-mustafa-furkan"
       ],
       "kaynak": "AKBİS",
-      "not": "Destekleyen: Tübitak 3005. Bitiş tarihi girilmemiş. Yürütücü bilgisi kaynakta yok; yürütücünün kurumu doğrulanmalı."
+      "not": "Destekleyen: TÜBİTAK 3005. Bitiş tarihi girilmemiş. Yürütücü bilgisi kaynakta yok; yürütücünün kurumu doğrulanmalı."
      }
     ]
    },
@@ -368,16 +4760,6 @@
       ],
       "kisiler": [
        "aydin-fatih"
-      ],
-      "kaynak": "YÖK + AKBİS",
-      "not": ""
-     },
-     {
-      "cells": [
-       "ÇORAMIK MUSTAFA, GÜNEŞ HÜSEYİN, ÇITAK HAKAN, BIÇAKÇI SABRİ, EGE YAVUZ (2025). Detection of subsurface cracks in marble: application of artificial intelligence based on ultrasonic technique. Nondestructive Testing and Evaluation. https://doi.org/10.1080/10589759.2025.2560596 [SCI-Expanded]"
-      ],
-      "kisiler": [
-       "gunes-huseyin"
       ],
       "kaynak": "YÖK + AKBİS",
       "not": ""
@@ -758,7 +5140,7 @@
     "rows": [
      {
       "cells": [
-       "Mühendislikte Güncel Kavramlar ve Yenilikçi Araştırmalar\nBölüm Adı: Güneş Paneli Kusurlarının Görüntü İşleme ModelleriyleOtomatik Tespiti: Elektrolüminesans Görüntüler ÜzerindenModel Karşılaştırmalı Yaklaşım, İSTANBULLU AYHAN, ÖZEL FARUK, Yayın Yeri: All Sciences Academy, Editör: ÖZKAYA UMUT, Sayfa sayısı: 768, ISBN: 978-625-8536-32-4"
+       "Mühendislikte Güncel Kavramlar ve Yenilikçi Araştırmalar\nBölüm Adı: Güneş Paneli Kusurlarının Görüntü İşleme Modelleriyle Otomatik Tespiti: Elektrolüminesans Görüntüler Üzerinden Model Karşılaştırmalı Yaklaşım, ÖZEL FARUK, İSTANBULLU AYHAN, Yayın Yeri: All Sciences Academy, Editör: ÖZKAYA UMUT, Sayfa sayısı: 768, ISBN: 978-625-8536-32-4"
       ],
       "kisiler": [
        "istanbullu-ayhan"
@@ -961,7 +5343,7 @@
      {
       "cells": [
        "Doç. Dr. Hüseyin GÜNEŞ",
-       "2KEK GAMES BİLİŞİM TEKNOLOJİLERİ ANONİM ŞİRKETİ",
+       "MECHASIM TEKNOLOJİ ANONİM ŞİRKETİ",
        "",
        "Mobil Oyun Programlama (Ortak)",
        "Ortağı olduğum mobil oyun geliştirme firmasından, yönetim, ekip liderliği ve programlama faaliyetleri yürütüyorum."
@@ -1040,8 +5422,8 @@
      },
      {
       "cells": [
-       "Video Oyunlarında Rakip Konumunu Tahmin Eden Yapay Zeka Geliştirilmesi: League of Legends Uygulaması",
-       "Ömer Faruk ÇIKGEL",
+       "Yapay zeka ve görüntülü işleme yöntemleriyle fitness takip uygulaması geliştirilmesi",
+       "Ilgar MAMEDOV",
        "Yüksek Lisans",
        "Devam Ediyor",
        "Doç. Dr. Hüseyin GÜNEŞ"
@@ -1054,8 +5436,8 @@
      },
      {
       "cells": [
-       "Yapay zeka ve görüntülü işleme yöntemleriyle fitness takip uygulaması geliştirilmesi",
-       "Ilgar MAMEDOV",
+       "Video Oyunlarında Rakip Konumunu Tahmin Eden Yapay Zeka Geliştirilmesi: League of Legends Uygulaması",
+       "Ömer Faruk ÇIKGEL",
        "Yüksek Lisans",
        "Devam Ediyor",
        "Doç. Dr. Hüseyin GÜNEŞ"
@@ -1189,7 +5571,7 @@
        "Bölüm Başkan Yardımcısı",
        "BALIKESİR ÜNİVERSİTESİ / MÜHENDİSLİK FAKÜLTESİ / BİLGİSAYAR MÜHENDİSLİĞİ BÖLÜMÜ",
        "2025",
-       "devam ediyor"
+       "2026"
       ],
       "kisiler": [
        "kahraman-abdulgani"
@@ -1644,6 +6026,20 @@
      {
       "cells": [
        "ISG1",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "2"
+      ],
+      "kisiler": [
+       "kahraman-abdulgani"
+      ],
+      "kaynak": "YÖK",
+      "not": ""
+     },
+     {
+      "cells": [
+       "ISG2",
        "2025-2026",
        "Lisans",
        "Türkçe",
@@ -2584,37 +6980,9 @@
      {
       "cells": [
        "",
-       "Makine Öğrenmesi Yöntemleri ile Kripto Varlık Piyasalarında Fiyat Balonlarının Tahmini",
-       "Prof. Dr. Ayhan İSTANBULLU (görevi belirtilmemiş)",
-       "19.06.2024",
-       ""
-      ],
-      "kisiler": [
-       "istanbullu-ayhan"
-      ],
-      "kaynak": "AKBİS",
-      "not": "Bitiş tarihi girilmemiş. Yürütücü bilgisi kaynakta yok; yürütücünün kurumu doğrulanmalı."
-     },
-     {
-      "cells": [
-       "",
        "Kızılötesi görüntülerde derinlik tahmini (IR Depth Estimation)",
        "Prof. Dr. Ayhan İSTANBULLU (görevi belirtilmemiş)",
        "30.12.2024",
-       ""
-      ],
-      "kisiler": [
-       "istanbullu-ayhan"
-      ],
-      "kaynak": "AKBİS",
-      "not": "Bitiş tarihi girilmemiş. Yürütücü bilgisi kaynakta yok; yürütücünün kurumu doğrulanmalı."
-     },
-     {
-      "cells": [
-       "",
-       "Derin Öğrenme Algoritmaları kullanılarak Elektrolüminesans Görüntüleri ile Fotovoltaik Hücrelerde Kusur Tespiti",
-       "Prof. Dr. Ayhan İSTANBULLU (görevi belirtilmemiş)",
-       "29.04.2024",
        ""
       ],
       "kisiler": [
@@ -2694,6 +7062,34 @@
     ],
     "liste": false,
     "rows": [
+     {
+      "cells": [
+       "",
+       "Derin Öğrenme Algoritmaları kullanılarak Elektrolüminesans Görüntüleri ile Fotovoltaik Hücrelerde Kusur Tespiti",
+       "Faruk ÖZEL (Araştırmacı), Prof. Dr. Ayhan İSTANBULLU (Danışman)",
+       "29.04.2024 / 04.02.2026",
+       "45000"
+      ],
+      "kisiler": [
+       "istanbullu-ayhan"
+      ],
+      "kaynak": "YÖK + AKBİS",
+      "not": "Yürütücü bilgisi kaynakta yok; yürütücünün kurumu doğrulanmalı."
+     },
+     {
+      "cells": [
+       "",
+       "Makine Öğrenmesi Yöntemleri ile Kripto Varlık Piyasalarında Fiyat Balonlarının Tahmini",
+       "Fatma Feyza AKYOL (Araştırmacı), Prof. Dr. Ayhan İSTANBULLU (Danışman)",
+       "19.06.2024 / 04.02.2026",
+       "30000"
+      ],
+      "kisiler": [
+       "istanbullu-ayhan"
+      ],
+      "kaynak": "YÖK + AKBİS",
+      "not": "Yürütücü bilgisi kaynakta yok; yürütücünün kurumu doğrulanmalı."
+     },
      {
       "cells": [
        "",
@@ -2790,7 +7186,7 @@
        "ceylan-mustafa-furkan"
       ],
       "kaynak": "AKBİS",
-      "not": "Destekleyen: Tübitak 3005. Bitiş tarihi girilmemiş. Yürütücü bilgisi kaynakta yok; yürütücünün kurumu doğrulanmalı."
+      "not": "Destekleyen: TÜBİTAK 3005. Bitiş tarihi girilmemiş. Yürütücü bilgisi kaynakta yok; yürütücünün kurumu doğrulanmalı."
      }
     ]
    },
@@ -2983,14 +7379,14 @@
      },
      {
       "cells": [
-       "Abdusalomov A. (2026). A Prosody-Guided Multi-Stream Framework for Universal Detection of AI-Synthesized Speech across Codec and Vocoder Domains. Computers Materials and Continua. https://doi.org/10.32604/cmc.2026.080444 [WoS JCR Q2]"
+       "İSTANBULLU AYHAN,ABDUSALOMOV AKMALBEK (2026). A Prosody-Guided Multi-Stream Framework for Universal Detection of AI-Synthesized Speech across Codec and Vocoder Domains. Computers Materials and Continua. https://doi.org/10.32604/cmc.2026.080444 [SCI]"
       ],
       "kisiler": [
        "abdusalomov-akmalbek",
        "istanbullu-ayhan"
       ],
-      "kaynak": "AKBİS",
-      "not": "AKBİS (WoS/Scopus) kaydı; endeks türü (SCIE/ESCI) doğrulanmalı."
+      "kaynak": "YÖK + AKBİS",
+      "not": ""
      },
      {
       "cells": [
@@ -3014,13 +7410,23 @@
      },
      {
       "cells": [
-       "Tasci M. (2026). Layer-specific parallelization for FPGA-based convolutional neural network accelerators: Performance and resource evaluation. Journal of Electrical Engineering. https://doi.org/10.2478/jee-2026-0021 [WoS JCR Q3]"
+       "ABDUSALOMOV AKMALBEK, Abdixalilov Ulmasjon, Uljaev Erkin, Sevinov Jasur, Sarsembayeva Talshyn, İSTANBULLU AYHAN, Umirzakova Sabina, Avazov Kuldoshbay (2026). A Computational Model of an Intelligent Optical Inspection and Sorting System for Apples Based on Color and Surface Quality. Algorithms, 19, 1-19. https://doi.org/10.3390/a19121024 [SCI]"
       ],
       "kisiler": [
        "istanbullu-ayhan"
       ],
-      "kaynak": "AKBİS",
-      "not": "AKBİS (WoS/Scopus) kaydı; endeks türü (SCIE/ESCI) doğrulanmalı."
+      "kaynak": "YÖK",
+      "not": ""
+     },
+     {
+      "cells": [
+       "İSTANBULLU AYHAN, TAŞCI MUSTAFA (2026). Layer-specific parallelization for FPGA-based convolutional neural network accelerators: Performance and resource evaluation. JOURNAL OF ELECTRICAL ENGINEERING-ELEKTROTECHNICKY CASOPIS, 77(3). https://doi.org/10.2478/jee-2026-0021 [SCI]"
+      ],
+      "kisiler": [
+       "istanbullu-ayhan"
+      ],
+      "kaynak": "YÖK + AKBİS",
+      "not": ""
      },
      {
       "cells": [
@@ -3034,12 +7440,22 @@
      },
      {
       "cells": [
+       "ÇORAMIK MUSTAFA, GÜNEŞ HÜSEYİN, ÇITAK HAKAN, BIÇAKÇI SABRİ, EGE YAVUZ (2026). Detection of subsurface cracks in marble: application of artificial intelligence based on ultrasonic technique. Nondestructive Testing and Evaluation, 41(9), 5916-5936. https://doi.org/10.1080/10589759.2025.2560596 [SCI-Expanded]"
+      ],
+      "kisiler": [
+       "gunes-huseyin"
+      ],
+      "kaynak": "YÖK",
+      "not": ""
+     },
+     {
+      "cells": [
        "KAHRAMAN ABDULGANİ (2026). What Can Be Known When a Mining Injury Is Reported? Temporal Availability and Severity Prediction in 24 Years of MSHA Records. Applied Sciences, 16. https://doi.org/10.3390/app162311851 [SCI-Expanded]"
       ],
       "kisiler": [
        "kahraman-abdulgani"
       ],
-      "kaynak": "YÖK",
+      "kaynak": "YÖK + AKBİS",
       "not": ""
      },
      {
@@ -3070,6 +7486,16 @@
        "kuvat-gultekin"
       ],
       "kaynak": "YÖK + AKBİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "CEYLAN MUSTAFA FURKAN, DALKILIÇ GÖKHAN (2026). Explainable and Edge-Deployable Machine Learning for Fine-Grained DoS/DDoS Detection in IoT Networks. Sensors, 26. https://doi.org/10.3390/s26247771 [SCI-Expanded]"
+      ],
+      "kisiler": [
+       "ceylan-mustafa-furkan"
+      ],
+      "kaynak": "YÖK",
       "not": ""
      }
     ]
@@ -3122,6 +7548,16 @@
      },
      {
       "cells": [
+       "Abdusalomov, Akmalbek, Igamberdiyev, Husan, Amirov, Shaxzod, Mamirov, Uktam, Sevinov, Jasur (2026). Physico-Analytical Modeling of an Industrial Low-Temperature Natural Gas Separation Line with Three-Section Cold Recovery and Propane Cooling. PROCESSES. https://doi.org/10.3390/pr14223645"
+      ],
+      "kisiler": [
+       "abdusalomov-akmalbek"
+      ],
+      "kaynak": "AKBİS",
+      "not": "AKBİS kaydı; endeks bilgisi yok, doğrulanmalı."
+     },
+     {
+      "cells": [
        "Abdusalomov, Akmalbek, Khusanov, Suban, Ibragimov, Islomnur, Sevinov, Jasur, Mukhiddinov, Mukhriddin (2026). Adaptive Discrete Control of a Rotary Dryer with Time Delay in Potash Fertilizer Production. PROCESSES. https://doi.org/10.3390/pr14050871"
       ],
       "kisiler": [
@@ -3129,6 +7565,16 @@
       ],
       "kaynak": "AKBİS",
       "not": "AKBİS kaydı; endeks bilgisi yok, doğrulanmalı."
+     },
+     {
+      "cells": [
+       "Ege Burak, GÜNEŞ HÜSEYİN, ÇITAK HAKAN, BIÇAKÇI SABRİ, ÇORAMIK MUSTAFA, EGE YAVUZ (2026). Material Design, Fiber Architecture, and Structural Applications in Ultra-High-Performance Concrete: A Critical Review on Mechanical Behavior, Durability, and Sustainability. Journal of Building Construction and Planning Research, 14(4), 184-221. https://doi.org/10.4236/jbcpr.2026.144009 [Diğer endeksler]"
+      ],
+      "kisiler": [
+       "gunes-huseyin"
+      ],
+      "kaynak": "YÖK + AKBİS",
+      "not": ""
      },
      {
       "cells": [
@@ -3142,7 +7588,17 @@
      },
      {
       "cells": [
-       "ÇITAK HAKAN, GÜNEŞ HÜSEYİN, Ege Burak, EGE YAVUZ, ÇORAMIK MUSTAFA, BIÇAKÇI SABRİ (2026). Crack Detection in Engineering Materials: A Systematic Review Based on Physical Principles. Journal of Electromagnetic Analysis and Applications, 18. https://doi.org/10.4236/jemaa.2026.183003 [Diğer endeksler]"
+       "ÇITAK HAKAN, GÜNEŞ HÜSEYİN, Ege Burak, EGE YAVUZ, ÇORAMIK MUSTAFA, BIÇAKÇI SABRİ (2026). Crack Detection in Engineering Materials: A Systematic Review Based on Physical Principles. Journal of Electromagnetic Analysis and Applications, 18(3). https://doi.org/10.4236/jemaa.2026.183003 [Diğer endeksler]"
+      ],
+      "kisiler": [
+       "gunes-huseyin"
+      ],
+      "kaynak": "YÖK + AKBİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "ÇITAK HAKAN, GÜNEŞ HÜSEYİN, BIÇAKÇI SABRİ, ÇORAMIK MUSTAFA, EGE YAVUZ (2026). Investigation of the Effects of Geometric Parameters on Cogging Torque and Efficiency in Brushless DC Motors. Journal of Electromagnetic Analysis and Applications, 18(2), 29-43. https://doi.org/10.4236/jemaa.2026.182002 [Diğer endeksler]"
       ],
       "kisiler": [
        "gunes-huseyin"
@@ -3162,7 +7618,7 @@
      },
      {
       "cells": [
-       "HAKAY Cennet Büşra, GENÇ SEVDANUR (2026). Comparative Analysis of Random Forest and Artificial Neural Network Models for Network Traffic Anomaly Detection on the NSL-KDD Dataset. Journal of Computational Optimization & Scientific Machine Learning, 1(1), 39-50. https://doi.org/10.56158/jcosml.2026.1.1.1 [Endekste taranmıyor]"
+       "GENÇ SEVDANUR (2026). Are Whole-Brain Virtual Twins Personal? Evidence from Open Connectome Data and a Bibliometric Review including Türkiye. Journal of Computational Bioengineering and Clinical Medicine. https://doi.org/10.56158/jcbcm [Diğer endeksler]"
       ],
       "kisiler": [
        "genc-sevdanur"
@@ -3182,7 +7638,27 @@
      },
      {
       "cells": [
+       "HAKAY Cennet Büşra, GENÇ SEVDANUR (2026). Comparative Analysis of Random Forest and Artificial Neural Network Models for Network Traffic Anomaly Detection on the NSL-KDD Dataset. Journal of Computational Optimization & Scientific Machine Learning, 1(1), 39-50. https://doi.org/10.56158/jcosml.2026.1.1.1 [Endekste taranmıyor]"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖK + AKBİS",
+      "not": ""
+     },
+     {
+      "cells": [
        "EZİRMİK ABDURRAHİM HÜSEYİN (2026). Makine Öğrenmesi Yöntemleriyle Ses Tabanlı Drone Tespiti. Harran Üniversitesi Mühendislik Dergisi, 11(4). https://doi.org/10.46578/humder.2006588 [Alan endeksleri]"
+      ],
+      "kisiler": [
+       "ezirmik-abdurrahim-huseyin"
+      ],
+      "kaynak": "YÖK + AKBİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "EZİRMİK ABDURRAHİM HÜSEYİN (2026). MIDI-Based Music Generation via Gated Recurrent Units. Journal of Computational Optimization & Scientific Machine Learning, 1(2), 17-29. https://doi.org/10.56158/jcosml.2026.1.02.9 [Diğer endeksler]"
       ],
       "kisiler": [
        "ezirmik-abdurrahim-huseyin"
@@ -3233,22 +7709,32 @@
      },
      {
       "cells": [
-       "EZİRMİK ABDURRAHİM HÜSEYİN, ÇİLOĞLUGİL BİROL (2026). A multi-feature approach for musical instrument classification using machine learning. Balıkesir Üniversitesi Fen Bilimleri Enstitüsü Dergisi, 28(1), 299-312. https://doi.org/10.25092/baunfbed.1706872 [TR DİZİN]"
+       "Yetim Ecrin, TOPRAK Ahmet Furkan, GENÇ SEVDANUR (2026). Pancreatic Cancer Diagnosis from Computed Tomography Images Via Multi-Instance Learning and Attention Mechanism-Based Deep Convolutional Neural Networks. Gazi Journal of Engineering Sciences. https://doi.org/10.30855/gmbd [TR DİZİN]"
       ],
       "kisiler": [
-       "ezirmik-abdurrahim-huseyin"
+       "genc-sevdanur"
       ],
       "kaynak": "YÖK + AKBİS",
       "not": ""
      },
      {
       "cells": [
-       "GÜVEN ASLIHAN, EZİRMİK ABDURRAHİM HÜSEYİN, CEYLAN MUSTAFA FURKAN, AYDIN FATİH (2026). Stage Classification of Alzheimer’s Disease MRI Data via Deep Neural Network Architectures. Mühendislik Bilimleri ve Araştırmaları Dergisi, 8(1), 93-103. https://doi.org/10.46387/bjesr.1869200 [TR DİZİN]"
+       "GENÇ SEVDANUR (2026). Flight Delay Prediction and Sector Capacity Optimisation in Turkish Airspace: Tabular, Sequence-Based and Hybrid Machine Learning Models with a Quantum-Inspired QUBO Approach. Gazi Journal of Engineering Sciences. https://doi.org/10.30855/gmbd [TR DİZİN]"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖK + AKBİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "EZİRMİK ABDURRAHİM HÜSEYİN, ÇİLOĞLUGİL BİROL (2026). A multi-feature approach for musical instrument classification using machine learning. Balıkesir Üniversitesi Fen Bilimleri Enstitüsü Dergisi, 28(1), 299-312. https://doi.org/10.25092/baunfbed.1706872 [TR DİZİN]"
       ],
       "kisiler": [
        "ezirmik-abdurrahim-huseyin"
       ],
-      "kaynak": "YÖK",
+      "kaynak": "YÖK + AKBİS",
       "not": ""
      },
      {
@@ -3278,6 +7764,16 @@
       ],
       "kaynak": "YÖK + AKBİS",
       "not": ""
+     },
+     {
+      "cells": [
+       "Bidge Yayınları\nBölüm Adı: Sağlıkta Yapay Zeka Entegrasyonu: Klinik Uygulamalar, Veri Eğemenliği ve Eğitimde Dönüşüm, GENÇ SEVDANUR, Türkoğlu Nefise, Yayın Yeri: Bidge Yayınları, Sayfa sayısı: 1, ISBN: 1"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖK + AKBİS",
+      "not": ""
      }
     ]
    },
@@ -3287,6 +7783,46 @@
     "cols": null,
     "liste": true,
     "rows": [
+     {
+      "cells": [
+       "Yapay Zekâ ve Dijital Teknolojilerde Güncel Araştırmalar: Algoritmalar, Görüntü İşleme Ve Akıllı Uygulamalar\nBölüm Adı: UYDU GÖRÜNTÜSÜ VERİ SETLERİNDE BENZERLİK TESPİTİ İÇİN HİBRİT SİSTEM, Kurç Mustafa, İSTANBULLU AYHAN, Yayın Yeri: Bidge Yayınevi, Editör: GÜLBANDILAR EYYÜP, Sayfa sayısı: 306, ISBN: 978-625-5057-86-0"
+      ],
+      "kisiler": [
+       "istanbullu-ayhan"
+      ],
+      "kaynak": "YÖK + AKBİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Bilişim Sistemleri ve Bilgisayar Bilimlerinde Yapay Zekâ: Kuramsal Temeller ve İleri Yaklaşımlar\nBölüm Adı: YAPAY ZEKÂ DESTEKLİ OTOMATİK GAYRİMENKUL DEĞERLEME: KURAMSAL TEMELLER VE KARAR DESTEK YAKLAŞIMI, ŞENGÜL BÜNYAMİN, İSTANBULLU AYHAN, Yayın Yeri: Vizetek, Editör: ÖZÇİFT AKIN, Sayfa sayısı: 190, ISBN: 978-625-382-324-5"
+      ],
+      "kisiler": [
+       "istanbullu-ayhan"
+      ],
+      "kaynak": "YÖK",
+      "not": ""
+     },
+     {
+      "cells": [
+       "HEALTH & SCIENCE 2026-I\nBölüm Adı: Machine Learning And Artificial Intelligence Applications In Parkinson’s Disease: A Comprehensive Review Of The Last Decade, GENÇ SEVDANUR, Yayın Yeri: Efe Akademi, Editör: KAFADAR HÜSEYİN, Sayfa sayısı: 320, ISBN: 978-625-392-859-9"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖK + AKBİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Computational Intelligence, Optimization and Control Techniques in Engineering Sciences\nBölüm Adı: Physics-Informed Neural Networks: Fundamental Principles and Their Use in Geothermal Gradient Modelling, GENÇ SEVDANUR, Yayın Yeri: Ideal Kultur Akademi, Sayfa sayısı: 300, ISBN: 978-625-5540-34-8"
+      ],
+      "kisiler": [
+       "genc-sevdanur"
+      ],
+      "kaynak": "YÖK + AKBİS",
+      "not": ""
+     },
      {
       "cells": [
        "Sağlık Turizminde Veri Bilimi ve Yapay Zeka\nBölüm Adı: Sağlık Turizminde Kuantum Yapay Zeka ve Hesaplama Yaklaşımları: Teori, Uygulama ve Gelecek Öngörüleri, GENÇ SEVDANUR, Yayın Yeri: Detay Yayıncılık, Editör: KÖSE Gamze, KÖSE UTKU, Sayfa sayısı: 500, ISBN: 978-625-8822-26-7"
@@ -3330,26 +7866,6 @@
      {
       "cells": [
        "Yapay Zekâ ve Veri Analitiğinde İstatiksel Temeller ve Uygulamalar\nBölüm Adı: Sağlık ve Biyoinformatikte Yapay Zeka Uygulamaları - Applications of Artificial Intelligence in Healthcare and Bioinformatics, GENÇ SEVDANUR, Yayın Yeri: Vizetek Yayıncılık, Sayfa sayısı: 200, ISBN: https://doi.org/10.54637/vizetek.9786253822491"
-      ],
-      "kisiler": [
-       "genc-sevdanur"
-      ],
-      "kaynak": "YÖK + AKBİS",
-      "not": ""
-     },
-     {
-      "cells": [
-       "Computational Intelligence, Optimization and Control Techniques in Engineering Sciences\nBölüm Adı: Physics-Informed Neural Networks: Fundamental Principles and Their Use in Geothermal Gradient Modelling, GENÇ SEVDANUR, Yayın Yeri: Ideal Kultur Akademi, Sayfa sayısı: 300, ISBN: 978-625-5540-34-8"
-      ],
-      "kisiler": [
-       "genc-sevdanur"
-      ],
-      "kaynak": "YÖK + AKBİS",
-      "not": ""
-     },
-     {
-      "cells": [
-       "HEALTH & SCIENCE 2026-I\nBölüm Adı: Machine Learning And Artificial Intelligence Applications In Parkinson’s Disease: A Comprehensive Review Of The Last Decade, GENÇ SEVDANUR, Yayın Yeri: Efe Akademi, Editör: KAFADAR HÜSEYİN, Sayfa sayısı: 320, ISBN: 978-625-392-859-9"
       ],
       "kisiler": [
        "genc-sevdanur"
@@ -3416,6 +7932,56 @@
      },
      {
       "cells": [
+       "MAMEDOV ILGAR, GÜNEŞ HÜSEYİN, \"Tek Referans Videodan Çevrimiçi Faz Hizalama ile Telerehabilitasyon Egzersizlerinde Doğruluk Değerlendirmesi ve Tekrar Sayımı\", II. INTERNATIONAL SCIENTIFIC RESEARCH CONGRESS, 28.11.2026, Konya, TÜRKİYE. (Tam metin bildiri)"
+      ],
+      "kisiler": [
+       "gunes-huseyin"
+      ],
+      "kaynak": "YÖK",
+      "not": ""
+     },
+     {
+      "cells": [
+       "GÜNEŞ HÜSEYİN, PALABIYIK SERKAN, Ege Burak, \"TRANSFORMING ARCHITECTURAL ELEMENTS INTO VECTOR-BASED AND CAD-COMPATIBLE DATA THROUGH OPEN-OCABULARY SEGMENTATION IN ARCHITECTURAL IMAGES\", 9th INTERNATIONAL CAPPADOCIA SCIENTIFIC RESEARCH CONGRESS, 03.07.2026, 791-799. (Tam metin bildiri)"
+      ],
+      "kisiler": [
+       "gunes-huseyin"
+      ],
+      "kaynak": "YÖK + AKBİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "ÇİÇEK NEVFEL EMRE, GÜNEŞ HÜSEYİN, \"GERÇEK ZAMANLI KONUŞMADAN TÜRK İŞARET DİLİNE (TİD) KURAL TABANLI VE MORFOLOJİK SÖZDİSİMSEL DÖNÜMÜŞ MODÜLÜ\", ASES 3ND INTERNATIONAL KIRKLARELI CONGRESS ON SCIENTIFIC STUDIES, 27.11.2026, Kırklareli, TÜRKİYE. (Tam metin bildiri)"
+      ],
+      "kisiler": [
+       "gunes-huseyin"
+      ],
+      "kaynak": "YÖK + AKBİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "GÜNEŞ HÜSEYİN, PALABIYIK SERKAN, Ege Burak, \"CONTEXT-PRESERVING ARCHITECTURAL STYLE TRANSFORMATION IN URBAN IMAGES USING SEGMENTATION-GUIDED GENERATIVE AI\", 9th INTERNATIONAL CAPPADOCIA SCIENTIFIC RESEARCH CONGRESS, 03.07.2026, Nevşehir, TÜRKİYE, 800-802. (Özet bildiri)"
+      ],
+      "kisiler": [
+       "gunes-huseyin"
+      ],
+      "kaynak": "YÖK + AKBİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "KAHRAMAN ABDULGANİ, \"A Comparative Review of Open-Source Libraries for Concept Drift Detection in Data Streams: MOA, River, CapyMOA, and Frouros\", 2026 10th International Symposium on Multidisciplinary Studies and Innovative Technologies (ISMSIT) 2026-12-01 | Conference paper, 13.11.2026, TÜRKİYE. (Tam metin bildiri)"
+      ],
+      "kisiler": [
+       "kahraman-abdulgani"
+      ],
+      "kaynak": "YÖK + AKBİS",
+      "not": ""
+     },
+     {
+      "cells": [
        "GENÇ SEVDANUR, ÇELİKASLAN ŞİRİN GÜLTEN, \"Comparative Analysis of Classical Machine Learning and Quantum Machine Learning on the NASA C-MAPSS Turbofan Engine Dataset: A Comprehensive Experimental Evaluation Focused on Fault Detection (FD001–FD004)\", 11th International Conference on Computer Science and Engineering (UBMK 2026), 19.08.2026, İstanbul, TÜRKİYE. (Tam metin bildiri)"
       ],
       "kisiler": [
@@ -3476,7 +8042,17 @@
      },
      {
       "cells": [
-       "Bakhrieva Khurshida, İSTANBULLU AYHAN, CEYLAN MUSTAFA FURKAN, \"POWER GENERATION FORECASTING BASED ON MACHINE LEARNING MODELS\", Sustainable Development and Green Technologies in Higher Education: International Experience and Innovative Solutions, 21.09.2026, Taşkent, ÖZBEKİSTAN, 251-255. (Tam metin bildiri)"
+       "CEYLAN MUSTAFA FURKAN, ÖZER MEHMET, Çakıl İlhan, BALIKOĞLU FATİH, \"Kompozit Laminatların Mekanik Tepkilerinin Tahmininde Makine Öğrenmesi Algoritmalarının Karşılaştırmalı Analizi\", 8th International ÜSKÜDAR Scientific Research Congress, 28.11.2026, İstanbul, TÜRKİYE, 248-264. (Tam metin bildiri)"
+      ],
+      "kisiler": [
+       "ceylan-mustafa-furkan"
+      ],
+      "kaynak": "YÖK",
+      "not": ""
+     },
+     {
+      "cells": [
+       "KARAKOÇ DOĞANCAN, DALKILIÇ GÖKHAN, CEYLAN MUSTAFA FURKAN, \"AI Agent-Assisted Lightweight Intrusion Detection for IoT Devices\", 2026 8th International Congress on Human-Computer Interaction, Optimization and Robotic Applications (ICHORA), 21.05.2026, ANKARA, TÜRKİYE. (Tam metin bildiri)"
       ],
       "kisiler": [
        "ceylan-mustafa-furkan"
@@ -3486,7 +8062,7 @@
      },
      {
       "cells": [
-       "KARAKOÇ DOĞANCAN, DALKILIÇ GÖKHAN, CEYLAN MUSTAFA FURKAN, \"AI Agent-Assisted Lightweight Intrusion Detection for IoT Devices\", 2026 8th International Congress on Human-Computer Interaction, Optimization and Robotic Applications (ICHORA), 21.05.2026, ANKARA, TÜRKİYE. (Tam metin bildiri)"
+       "Bakhrieva Khurshida, İSTANBULLU AYHAN, CEYLAN MUSTAFA FURKAN, \"POWER GENERATION FORECASTING BASED ON MACHINE LEARNING MODELS\", Sustainable Development and Green Technologies in Higher Education: International Experience and Innovative Solutions, 21.09.2026, Taşkent, ÖZBEKİSTAN, 251-255. (Tam metin bildiri)"
       ],
       "kisiler": [
        "ceylan-mustafa-furkan"
@@ -3518,7 +8094,7 @@
      {
       "cells": [
        "Doç. Dr. Hüseyin GÜNEŞ",
-       "2KEK GAMES BİLİŞİM TEKNOLOJİLERİ ANONİM ŞİRKETİ",
+       "MECHASIM TEKNOLOJİ ANONİM ŞİRKETİ",
        "",
        "Mobil Oyun Programlama (Ortak)",
        "Ortağı olduğum mobil oyun geliştirme firmasından, yönetim, ekip liderliği ve programlama faaliyetleri yürütüyorum."
@@ -3683,6 +8259,20 @@
       "cells": [
        "Patlayıcı Madde İmha Uzmanları için Akıllı Gözlük Tabanlı, Yapay Zekâ Destekli Mühimmat Tanıma ve Güvenlik Asistanı",
        "Elbruz Nart ŞURUH",
+       "Yüksek Lisans",
+       "Devam Ediyor",
+       "Doç. Dr. Hüseyin GÜNEŞ"
+      ],
+      "kisiler": [
+       "gunes-huseyin"
+      ],
+      "kaynak": "YÖK + AKBİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Büyük Dil Modeli Tabanlı Çoklu Ajanlarla Pazar Yeri Operasyon Yönetimi: Diş Hekimliği Ürünleri Örneğinde Simülasyon Tabanlı Bir Değerlendirme",
+       "İbrahim Furkan ÖZKAN",
        "Yüksek Lisans",
        "Devam Ediyor",
        "Doç. Dr. Hüseyin GÜNEŞ"
@@ -3885,7 +8475,7 @@
        "Bölüm Başkan Yardımcısı",
        "BALIKESİR ÜNİVERSİTESİ / MÜHENDİSLİK FAKÜLTESİ / BİLGİSAYAR MÜHENDİSLİĞİ BÖLÜMÜ",
        "2025",
-       "devam ediyor"
+       "2026"
       ],
       "kisiler": [
        "kahraman-abdulgani"
@@ -4115,6 +8705,20 @@
      },
      {
       "cells": [
+       "ISG2",
+       "2025-2026",
+       "Lisans",
+       "Türkçe",
+       "2"
+      ],
+      "kisiler": [
+       "kahraman-abdulgani"
+      ],
+      "kaynak": "YÖK",
+      "not": ""
+     },
+     {
+      "cells": [
        "Makine Ogrenmesi",
        "2025-2026",
        "Lisans",
@@ -4145,6 +8749,62 @@
       "cells": [
        "Yapay Sinir Aglari",
        "2025-2026",
+       "Yüksek Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "kahraman-abdulgani"
+      ],
+      "kaynak": "YÖK",
+      "not": ""
+     },
+     {
+      "cells": [
+       "ISG1",
+       "2026-2027",
+       "Lisans",
+       "Türkçe",
+       "2"
+      ],
+      "kisiler": [
+       "kahraman-abdulgani"
+      ],
+      "kaynak": "YÖK",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Information Technologies",
+       "2026-2027",
+       "Lisans",
+       "İngilizce",
+       "2"
+      ],
+      "kisiler": [
+       "kahraman-abdulgani"
+      ],
+      "kaynak": "YÖK",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Makine Ogrenmesi",
+       "2026-2027",
+       "Lisans",
+       "Türkçe",
+       "3"
+      ],
+      "kisiler": [
+       "kahraman-abdulgani"
+      ],
+      "kaynak": "YÖK",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Yapay Sinir Aglari",
+       "2026-2027",
        "Yüksek Lisans",
        "Türkçe",
        "3"
