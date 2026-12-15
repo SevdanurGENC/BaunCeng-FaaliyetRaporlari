@@ -13,24 +13,6 @@ kayıtları da ekler. Hocaların adı ve unvanı her iki durumda AKBİS'ten geli
 | Pzt, Çar, Cum 06:00–07:00 | Google Apps Script (`google/Kod.gs`) | Veriyi çeker ve kendi deposunda saklar |
 | Aynı gün 08:17'den sonra | GitHub Actions | Veriyi Google adresinden alır, raporu üretir, siteyi yayınlar |
 
-YÖK Akademik, GitHub'ın yurt dışındaki sunucularına kapalı olduğu için veriyi Google betiği çeker.
-Token ya da secret gerekmez, ücretli bir hizmet kullanılmaz.
-
-## Kurulum
-
-### A. Google
-
-1. [script.google.com](https://script.google.com) → projenizi açın, içindekileri silip `google/Kod.gs` içeriğini yapıştırın, kaydedin.
-2. Üstteki işlev listesinden **kur**'u seçip **Çalıştır**'a basın. Kayıtta "Tamam: … kişi" yazmalı.
-3. **Dağıt → Yeni dağıtım** → dişli simgesi → **Web uygulaması**. Yürüten: **Ben**, erişimi olan: **Herkes** → **Dağıt**.
-4. `/exec` ile biten web uygulaması adresini kopyalayın.
-
-### B. GitHub
-
-1. **Public** bir depoya bu klasördeki dosyaları yükleyin (`.github` klasörü dahil).
-2. **Settings → Pages → Source: GitHub Actions** seçin.
-3. `veri_kaynagi.txt` dosyasını düzenleyip içine yalnızca Google adresini yazın, kaydedin. İş akışı kendiliğinden başlar.
-
 ## Kontrol
 
 - Her çalıştırmanın **Summary** sayfasında eklenen ve kaldırılan kayıtlar görünür (YÖKSİS görünümü).
