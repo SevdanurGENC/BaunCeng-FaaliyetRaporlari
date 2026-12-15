@@ -552,7 +552,11 @@ HTML = r"""<!DOCTYPE html>
   .tema { background:none; border:1px solid var(--line); color:var(--text); border-radius:6px; width:30px; height:30px; cursor:pointer; font-size:15px; line-height:1; flex-shrink:0; }
   .tema:hover { background:var(--bg); }
   .kaynak { display:flex; gap:7px; align-items:center; margin-top:10px; font-size:13px; cursor:pointer; }
-  .guncel { color:var(--muted); font-size:11px; margin-top:6px; }
+  .guncel { display:flex; flex-wrap:wrap; gap:2px 8px; align-items:baseline; margin-bottom:18px; padding:10px 14px; border-radius:8px;
+            background:var(--accent-bg); border-left:4px solid var(--accent); font-size:15px; }
+  .guncel b { font-size:16px; }
+  .guncel span { color:var(--muted); font-size:13px; }
+  .guncel.eski { background:var(--warn-bg); border-left-color:var(--warn); }
   * { box-sizing:border-box; }
   body { margin:0; font:14px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--text); background:var(--bg); }
   .wrap { display:flex; min-height:100vh; }
@@ -560,7 +564,9 @@ HTML = r"""<!DOCTYPE html>
   aside header { padding:16px; border-bottom:1px solid var(--line); }
   aside h1 { font-size:15px; margin:0 0 2px; }
   .kimlik { display:flex; gap:10px; align-items:center; }
-  .kimlik img { width:44px; height:44px; flex-shrink:0; }
+  .kimlik a { flex-shrink:0; border-radius:50%; }
+  .kimlik a:hover { opacity:.8; }
+  .kimlik img { width:44px; height:44px; display:block; }
   aside .sub { color:var(--muted); font-size:12px; }
   .ctl { display:flex; gap:6px; margin-top:10px; }
   .ctl select, .ctl input { padding:6px 8px; border:1px solid var(--line); border-radius:6px; font:inherit; background:var(--input); color:var(--text); }
@@ -616,7 +622,7 @@ HTML = r"""<!DOCTYPE html>
   <aside>
     <header>
       <div class="ust">
-        <div class="kimlik"><img id="logo" src="__LOGO__" alt="Balıkesir Üniversitesi logosu"><div><h1 id="baslik"></h1><div class="sub" id="altbaslik"></div></div></div>
+        <div class="kimlik"><a id="anaSayfa" href="./" title="Ana sayfaya dön" aria-label="Ana sayfaya dön"><img id="logo" src="__LOGO__" alt="Balıkesir Üniversitesi logosu"></a><div><h1 id="baslik"></h1><div class="sub" id="altbaslik"></div></div></div>
         <button type="button" class="tema" id="tema" aria-label="Temayı değiştir" title="Açık / koyu tema"></button>
       </div>
       <div class="ctl">
@@ -625,11 +631,13 @@ HTML = r"""<!DOCTYPE html>
       </div>
       <label class="kaynak"><input type="checkbox" id="akbis"> AKBİS kayıtlarını da göster</label>
       <button type="button" class="btn" id="topluWord" title="Tüm bölüm, şablondaki C-1 … C-16 başlıklarıyla">Toplu Word raporu (.docx)</button>
-      <div class="guncel" id="guncel"></div>
     </header>
     <ul id="liste"></ul>
   </aside>
-  <main id="icerik"></main>
+  <main>
+    <div class="guncel" id="guncel" role="status"></div>
+    <div id="icerik"></div>
+  </main>
 </div>
 <script id="veri" type="application/json">__DATA__</script>
 <script>
@@ -700,7 +708,7 @@ HTML = r"""<!DOCTYPE html>
     if (bolumMu) {
       aktar.append(wbtn('Word’e aktar (toplu)', '__bolum__'));
       m.append(el('div', { class: 'bas' },
-        el('div', {}, el('h2', { text: yil + ' Yılı Birim Faaliyet Raporu' }), el('div', { class: 'birim', text: V.bolum + ' · ' + kaynakAdi() + ' · veri tarihi ' + V.tarih })),
+        el('div', {}, el('h2', { text: yil + ' Yılı Birim Faaliyet Raporu' }), el('div', { class: 'birim', text: V.bolum + ' · ' + kaynakAdi() })),
         aktar));
     } else {
       const links = el('div', { class: 'links' });
@@ -885,7 +893,18 @@ HTML = r"""<!DOCTYPE html>
   });
   window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', temaDugme);
   temaDugme();
-  $('#guncel').textContent = 'Son güncelleme: ' + V.tarih;
+  // Verinin kaynaklardan çekildiği an (Türkiye saati); 4 günden eskiyse şerit sarıya döner
+  (() => {
+    const [g, a, y, sa, dk] = V.tarih.split(/\D/).map(Number), iki = (n) => String(n).padStart(2, '0');
+    const gun = new Date(Date.UTC(y, a - 1, g));
+    const bugun = new Date(Date.now() + 3 * 3600e3);
+    const fark = Math.round((Date.UTC(bugun.getUTCFullYear(), bugun.getUTCMonth(), bugun.getUTCDate()) - gun) / 864e5);
+    const tarih = gun.toLocaleDateString('tr-TR', { day: 'numeric', month: 'long', year: 'numeric', weekday: 'long', timeZone: 'UTC' });
+    $('#guncel').append('Son güncelleme: ', el('b', { text: tarih + ', saat ' + iki(sa) + ':' + iki(dk) }),
+      el('span', { text: '(' + (fark <= 0 ? 'bugün' : fark === 1 ? 'dün' : fark + ' gün önce') + ')' }));
+    $('#guncel').classList.toggle('eski', fark > 4);
+  })();
+  $('#anaSayfa').href = location.pathname;  // yıl, kişi ve AKBİS seçimi sıfırlanır
 
   $('#topluWord').addEventListener('click', () => wordIndir('__bolum__'));
   $('#ara').addEventListener('input', liste);
