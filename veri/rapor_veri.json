@@ -1,6 +1,6 @@
 {
  "bolum": "Bilgisayar Mühendisliği Bölümü",
- "tarih": "18.12.2026 06:48",
+ "tarih": "21.12.2026 06:47",
  "yillar": {
   "2025": [
    {
@@ -7379,7 +7379,7 @@
      },
      {
       "cells": [
-       "İSTANBULLU AYHAN,ABDUSALOMOV AKMALBEK (2026). A Prosody-Guided Multi-Stream Framework for Universal Detection of AI-Synthesized Speech across Codec and Vocoder Domains. Computers Materials and Continua. https://doi.org/10.32604/cmc.2026.080444 [SCI]"
+       "ABDUSALOMOV AKMALBEK,Mukhiddinov Mukhriddin,İSTANBULLU AYHAN (2026). A Prosody-Guided Multi-Stream Framework for Universal Detection of AI-Synthesized Speech across Codec and Vocoder Domains. Computers Materials and Continua. https://doi.org/10.32604/cmc.2026.080444 [SCI]"
       ],
       "kisiler": [
        "abdusalomov-akmalbek",
@@ -7415,7 +7415,7 @@
       "kisiler": [
        "istanbullu-ayhan"
       ],
-      "kaynak": "YÖK",
+      "kaynak": "YÖK + AKBİS",
       "not": ""
      },
      {
@@ -7495,7 +7495,7 @@
       "kisiler": [
        "ceylan-mustafa-furkan"
       ],
-      "kaynak": "YÖK",
+      "kaynak": "YÖK + AKBİS",
       "not": ""
      }
     ]
@@ -7506,16 +7506,6 @@
     "cols": null,
     "liste": true,
     "rows": [
-     {
-      "cells": [
-       "OĞURLU YÜCEL,Nasimov Rashid,Sevinov Jasur,ABDUSALOMOV AKMALBEK,Nosir Narziev,Abdullaev Abbosjon,Kutlimuratov Alpamis,Avazov Kuldoshbay,Cho Young Im (2026). Measure-Based Supervision for Tiny Object Detection in Aerial Imagery. Computers. https://doi.org/10.3390/computers15110744 [ESCI]"
-      ],
-      "kisiler": [
-       "abdusalomov-akmalbek"
-      ],
-      "kaynak": "AKBİS",
-      "not": ""
-     },
      {
       "cells": [
        "Bolikulov, Furkat, Zohirov, Kudratjon, Mannonov, Gayrat, Khudayorov, Ulugbek, Temirov, Zavqiddin (2026). Fusion of MLP, XGBoost, and QAT-Optimized PointNet plus plus for Predicting Short-Term Dendrometer-Derived Stem Dynamics: An Edge-Oriented Computational Framework. SENSORS. https://doi.org/10.3390/s26175577"
@@ -7565,6 +7555,16 @@
       ],
       "kaynak": "AKBİS",
       "not": "AKBİS kaydı; endeks bilgisi yok, doğrulanmalı."
+     },
+     {
+      "cells": [
+       "OĞURLU YÜCEL,Nasimov Rashid,Sevinov Jasur,ABDUSALOMOV AKMALBEK,Nosir Narziev,Abdullaev Abbosjon,Kutlimuratov Alpamis,Avazov Kuldoshbay,Cho Young Im (2026). Measure-Based Supervision for Tiny Object Detection in Aerial Imagery. Computers. https://doi.org/10.3390/computers15110744 [ESCI]"
+      ],
+      "kisiler": [
+       "abdusalomov-akmalbek"
+      ],
+      "kaynak": "AKBİS",
+      "not": ""
      },
      {
       "cells": [
@@ -7800,7 +7800,7 @@
       "kisiler": [
        "istanbullu-ayhan"
       ],
-      "kaynak": "YÖK",
+      "kaynak": "YÖK + AKBİS",
       "not": ""
      },
      {
@@ -7937,7 +7937,7 @@
       "kisiler": [
        "gunes-huseyin"
       ],
-      "kaynak": "YÖK",
+      "kaynak": "YÖK + AKBİS",
       "not": ""
      },
      {
@@ -8047,7 +8047,7 @@
       "kisiler": [
        "ceylan-mustafa-furkan"
       ],
-      "kaynak": "YÖK",
+      "kaynak": "YÖK + AKBİS",
       "not": ""
      },
      {
