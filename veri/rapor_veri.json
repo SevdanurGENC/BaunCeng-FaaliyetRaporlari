@@ -1,6 +1,6 @@
 {
  "bolum": "Bilgisayar Mühendisliği Bölümü",
- "tarih": "21.12.2026 06:47",
+ "tarih": "23.12.2026 06:49",
  "yillar": {
   "2025": [
    {
@@ -2574,7 +2574,17 @@
     "rows": [
      {
       "cells": [
-       "ABDUSALOMOV AKMALBEK, Abdixalilov Ulmasjon, Uljaev Erkin, Sevinov Jasur, Sarsembayeva Talshyn, İSTANBULLU AYHAN, Umirzakova Sabina, Avazov Kuldoshbay (2026). A Computational Model of an Intelligent Optical Inspection and Sorting System for Apples Based on Color and Surface Quality. Algorithms, 19, 1-19. https://doi.org/10.3390/a19121024 [SCI]"
+       "Khamzaev Jamshid, Tulaganova Fotima, Saymanov Islambek, İSTANBULLU AYHAN, ABDUSALOMOV AKMALBEK, Khujamuratov Bekmurod, Primbetova Madina, Dauletbaev Asilbek, Abdullaeva Dilora, Saydullaev Humoyun, Makhmudov Fazliddin (2026). A Morphology-Aware Multi-Scale Feature Block for YOLOv11 in Blood Cell Detection from Peripheral Blood Smears. Computers, 15(12). https://doi.org/10.3390/computers15120939 [SCI]"
+      ],
+      "kisiler": [
+       "istanbullu-ayhan"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "ABDUSALOMOV AKMALBEK, Mukhiddinov Mukhriddin, Abdirazakov Fakhriddin, Kutlimuratov Alpamis, Alimova Nodira, Kalandarov Ilyos, İSTANBULLU AYHAN, Nasimov Rashid, Cho Young-Im (2026). A Prosody-Guided Multi-Stream Framework for Universal Detection of AI-Synthesized Speech across Codec and Vocoder Domains. Computers, Materials & Continua, 88(1). https://doi.org/10.32604/cmc.2026.080444 [SCI]"
       ],
       "kisiler": [
        "istanbullu-ayhan"
@@ -2594,7 +2604,47 @@
      },
      {
       "cells": [
-       "ABDUSALOMOV AKMALBEK, Mukhiddinov Mukhriddin, İSTANBULLU AYHAN (2026). A Prosody-Guided Multi-Stream Framework for Universal Detection of AI-Synthesized Speech across Codec and Vocoder Domains. Computers, Materials & Continua, 88(1). https://doi.org/10.32604/cmc.2026.080444 [SCI]"
+       "ABDUSALOMOV AKMALBEK, Abdixalilov Ulmasjon, Uljaev Erkin, Sevinov Jasur, Sarsembayeva Talshyn, İSTANBULLU AYHAN, Umirzakova Sabina, Avazov Kuldoshbay (2026). A Computational Model of an Intelligent Optical Inspection and Sorting System for Apples Based on Color and Surface Quality. Algorithms, 19, 1-19. https://doi.org/10.3390/a19121024 [SCI]"
+      ],
+      "kisiler": [
+       "istanbullu-ayhan"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "Avazov Kuldoshbay, İSTANBULLU AYHAN, Sevinov Jasur, pulotova Mokhira, Kholmanov Utkir, nurmamatova rahima, ABDUSALOMOV AKMALBEK, cho young ım (2026). Uncertainty-Aware Analytical Setpoint Optimization of Formalin Production: Identifiability-Aware Multiplicative Modeling, Stationary-Point-Anchored Robust Operation and Monte Carlo Risk Quantification. Processes, 14(24). https://doi.org/10.3390/pr14244096 [SCI]"
+      ],
+      "kisiler": [
+       "istanbullu-ayhan"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "İSTANBULLU AYHAN, CEYLAN MUSTAFA FURKAN, Askarxodjayevna Bakhrieva Khurshida (2026). POWER GENERATION FORECASTING BASED ON MACHINE LEARNING MODELS. Alfraganus University Conference Proceedings, 9(1), 251-255. https://doi.org/10.63294/afucon/vol9iss1/733 [SCI]"
+      ],
+      "kisiler": [
+       "istanbullu-ayhan"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "İSTANBULLU AYHAN, ABDUSALOMOV AKMALBEK, Kurbonalieva Dilshoda, Urishev Omadjon, Madaminov Adkhambek, Javliev Shakhzod, Umirzakova Sabina (2026). Advanced modeling for fire risk evaluation and intelligent preventive system. Transactions on Computational Modeling and Intelligent Systems, 2, 10043-10043. [SCI]"
+      ],
+      "kisiler": [
+       "istanbullu-ayhan"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "İSTANBULLU AYHAN, Usmanov Komil, Yakubova Noilakhon, Siddiqov Isomiddin (2026). Hybrid Quantum-Fuzzy Control for Intelligent Steam Heating Management in Thermal Power Plants. ECP 2025, 117(1). https://doi.org/10.3390/engproc2025117033 [SCI]"
       ],
       "kisiler": [
        "istanbullu-ayhan"
@@ -2716,6 +2766,16 @@
       ],
       "kisiler": [
        "gunes-huseyin"
+      ],
+      "kaynak": "YÖKSİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "ÖZCAN MEHMET (2026). Turizmde Ajan Tabanlı Yapay Zekâ Ekosistemi: Kavramsal Bir İnceleme, Güncel Uygulamalar ve Sektörel Yansımaları. Journal of Tourism Intelligence and Smartness, 9(2), 54-68. https://doi.org/10.58636/jtis.1994549 [Diğer endeksler]"
+      ],
+      "kisiler": [
+       "ozcan-mehmet"
       ],
       "kaynak": "YÖKSİS",
       "not": ""
@@ -7410,6 +7470,26 @@
      },
      {
       "cells": [
+       "Khamzaev Jamshid, Tulaganova Fotima, Saymanov Islambek, İSTANBULLU AYHAN, ABDUSALOMOV AKMALBEK, Khujamuratov Bekmurod, Primbetova Madina, Dauletbaev Asilbek, Abdullaeva Dilora, Saydullaev Humoyun, Makhmudov Fazliddin (2026). A Morphology-Aware Multi-Scale Feature Block for YOLOv11 in Blood Cell Detection from Peripheral Blood Smears. Computers, 15(12). https://doi.org/10.3390/computers15120939 [SCI]"
+      ],
+      "kisiler": [
+       "istanbullu-ayhan"
+      ],
+      "kaynak": "YÖK",
+      "not": ""
+     },
+     {
+      "cells": [
+       "İSTANBULLU AYHAN, TAŞCI MUSTAFA (2026). Layer-specific parallelization for FPGA-based convolutional neural network accelerators: Performance and resource evaluation. JOURNAL OF ELECTRICAL ENGINEERING-ELEKTROTECHNICKY CASOPIS, 77(3). https://doi.org/10.2478/jee-2026-0021 [SCI]"
+      ],
+      "kisiler": [
+       "istanbullu-ayhan"
+      ],
+      "kaynak": "YÖK + AKBİS",
+      "not": ""
+     },
+     {
+      "cells": [
        "ABDUSALOMOV AKMALBEK, Abdixalilov Ulmasjon, Uljaev Erkin, Sevinov Jasur, Sarsembayeva Talshyn, İSTANBULLU AYHAN, Umirzakova Sabina, Avazov Kuldoshbay (2026). A Computational Model of an Intelligent Optical Inspection and Sorting System for Apples Based on Color and Surface Quality. Algorithms, 19, 1-19. https://doi.org/10.3390/a19121024 [SCI]"
       ],
       "kisiler": [
@@ -7420,7 +7500,37 @@
      },
      {
       "cells": [
-       "İSTANBULLU AYHAN, TAŞCI MUSTAFA (2026). Layer-specific parallelization for FPGA-based convolutional neural network accelerators: Performance and resource evaluation. JOURNAL OF ELECTRICAL ENGINEERING-ELEKTROTECHNICKY CASOPIS, 77(3). https://doi.org/10.2478/jee-2026-0021 [SCI]"
+       "Avazov Kuldoshbay, İSTANBULLU AYHAN, Sevinov Jasur, pulotova Mokhira, Kholmanov Utkir, nurmamatova rahima, ABDUSALOMOV AKMALBEK, cho young ım (2026). Uncertainty-Aware Analytical Setpoint Optimization of Formalin Production: Identifiability-Aware Multiplicative Modeling, Stationary-Point-Anchored Robust Operation and Monte Carlo Risk Quantification. Processes, 14(24). https://doi.org/10.3390/pr14244096 [SCI]"
+      ],
+      "kisiler": [
+       "istanbullu-ayhan"
+      ],
+      "kaynak": "YÖK",
+      "not": ""
+     },
+     {
+      "cells": [
+       "İSTANBULLU AYHAN, CEYLAN MUSTAFA FURKAN, Askarxodjayevna Bakhrieva Khurshida (2026). POWER GENERATION FORECASTING BASED ON MACHINE LEARNING MODELS. Alfraganus University Conference Proceedings, 9(1), 251-255. https://doi.org/10.63294/afucon/vol9iss1/733 [SCI]"
+      ],
+      "kisiler": [
+       "istanbullu-ayhan"
+      ],
+      "kaynak": "YÖK",
+      "not": ""
+     },
+     {
+      "cells": [
+       "İSTANBULLU AYHAN, ABDUSALOMOV AKMALBEK, Kurbonalieva Dilshoda, Urishev Omadjon, Madaminov Adkhambek, Javliev Shakhzod, Umirzakova Sabina (2026). Advanced modeling for fire risk evaluation and intelligent preventive system. Transactions on Computational Modeling and Intelligent Systems, 2, 10043-10043. [SCI]"
+      ],
+      "kisiler": [
+       "istanbullu-ayhan"
+      ],
+      "kaynak": "YÖK",
+      "not": ""
+     },
+     {
+      "cells": [
+       "İSTANBULLU AYHAN, Usmanov Komil, Yakubova Noilakhon, Siddiqov Isomiddin (2026). Hybrid Quantum-Fuzzy Control for Intelligent Steam Heating Management in Thermal Power Plants. ECP 2025, 117(1). https://doi.org/10.3390/engproc2025117033 [SCI]"
       ],
       "kisiler": [
        "istanbullu-ayhan"
@@ -7608,12 +7718,32 @@
      },
      {
       "cells": [
+       "Ege B. (2026). Wall-illuminance-based optimization of light source positioning in interior spaces: A Python-based and preliminary field-evaluated approach. International Journal of Architectural Computing. https://doi.org/10.1177/14780771261519196"
+      ],
+      "kisiler": [
+       "gunes-huseyin"
+      ],
+      "kaynak": "AKBİS",
+      "not": "AKBİS kaydı; endeks bilgisi yok, doğrulanmalı."
+     },
+     {
+      "cells": [
        "EGE YAVUZ,ÇITAK HAKAN,BIÇAKÇI SABRİ,GÜNEŞ HÜSEYİN,ÇORAMIK MUSTAFA (2026). Design of Helical Coil-Gun Based on Self-Induction Coefficient and Projectile Size Optimization. Electrical, Control and Communication Engineering. https://doi.org/10.7250/ecce-2025-0002 [ESCI]"
       ],
       "kisiler": [
        "gunes-huseyin"
       ],
       "kaynak": "AKBİS",
+      "not": ""
+     },
+     {
+      "cells": [
+       "ÖZCAN MEHMET (2026). Turizmde Ajan Tabanlı Yapay Zekâ Ekosistemi: Kavramsal Bir İnceleme, Güncel Uygulamalar ve Sektörel Yansımaları. Journal of Tourism Intelligence and Smartness, 9(2), 54-68. https://doi.org/10.58636/jtis.1994549 [Diğer endeksler]"
+      ],
+      "kisiler": [
+       "ozcan-mehmet"
+      ],
+      "kaynak": "YÖK",
       "not": ""
      },
      {
@@ -7909,16 +8039,6 @@
     "cols": null,
     "liste": true,
     "rows": [
-     {
-      "cells": [
-       "Yakubova N., \"Hybrid Quantum-Fuzzy Control for Intelligent Steam Heating Management in Thermal Power Plants †\", Engineering Proceedings, 2026. (Scopus kaydı)"
-      ],
-      "kisiler": [
-       "istanbullu-ayhan"
-      ],
-      "kaynak": "AKBİS",
-      "not": "AKBİS'te makale olarak görünen kongre bildirisi; doğrulanmalı."
-     },
      {
       "cells": [
        "DAĞLI FURKAN ENES, CEYLAN MUSTAFA FURKAN, AYDIN FATİH, \"Temporal Convolutional Networks for Electrical Power Forecasting in Micro Gas Turbine\", 2026 34th Signal Processing and Communications Applications Conference (SIU), 07.07.2026, İstanbul, TÜRKİYE, 1-4. (Tam metin bildiri)"
